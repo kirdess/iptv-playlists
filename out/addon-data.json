@@ -828,6 +828,18 @@
 "user_agent": null
 },
 {
+"key": "ACLCornholeTV.us@SD",
+"id": "ACLCornholeTV.us",
+"name": "ACL Cornhole TV [1080p]",
+"plain": "ACL Cornhole TV",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/cefbbb3937025beb.png",
+"logo_src": "https://i.imgur.com/lBIq2ZD.png",
+"url": "https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "AmericanNinjaWarrior.us@SD",
 "id": "AmericanNinjaWarrior.us",
 "name": "American Ninja Warrior [1080p]",
@@ -2460,6 +2472,18 @@
 "user_agent": null
 },
 {
+"key": "SportsFirstTV.us@SD",
+"id": "SportsFirstTV.us",
+"name": "Sports First TV [1080p]",
+"plain": "Sports First TV",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3acdd04d92315ccb.png",
+"logo_src": "https://i.imgur.com/Vxnwrjm.png",
+"url": "https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "SportsGrid.us@SD",
 "id": "SportsGrid.us",
 "name": "SportsGrid [1080p]",
@@ -3980,6 +4004,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6ee974d3790e8593.png",
 "logo_src": "https://i.imgur.com/9UmR6cs.png",
 "url": "https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "DreamChannel.cm@SD",
+"id": "DreamChannel.cm",
+"name": "Dream Channel [1080p]",
+"plain": "Dream Channel",
+"group": "Culture FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7e2652a125abca0c.png",
+"logo_src": "https://i.ibb.co/2yCGTLP/download-65.jpg",
+"url": "https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8",
 "referrer": null,
 "user_agent": null
 },

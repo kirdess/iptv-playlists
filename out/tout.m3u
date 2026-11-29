@@ -141,6 +141,8 @@ https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1 tvg-id="ACCDigitalNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ab179f38a14435d9.png" tvg-country="US" group-title="4 Sports EN",ACC Digital Network [1080p]
 https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="ACLCornholeTV.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/cefbbb3937025beb.png" tvg-country="US" group-title="4 Sports EN",ACL Cornhole TV [1080p]
+https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
 #EXTINF:-1 tvg-id="AmericanNinjaWarrior.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c0d02b9a70508c62.png" tvg-country="US" group-title="4 Sports EN",American Ninja Warrior [1080p]
 https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
 #EXTINF:-1 tvg-id="AntenaPlayEvents.ro" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/828892cb07fb240e.png" tvg-country="RO" group-title="4 Sports EN",AntenaPlay Events [576p] {Not 24/7}
@@ -428,6 +430,8 @@ http://stream.mcquack.net/461/index.m3u8
 http://stream.mcquack.net/212/index.m3u8
 #EXTINF:-1 tvg-id="Sport.kg" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/19f2ade640f86399.png" tvg-country="KG" group-title="4 Sports EN",Sport [480p] {Not 24/7}
 https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8
+#EXTINF:-1 tvg-id="SportsFirstTV.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3acdd04d92315ccb.png" tvg-country="US" group-title="4 Sports EN",Sports First TV [1080p]
+https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
 #EXTINF:-1 tvg-id="SportsGrid.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d844344ef0e6d10a.png" tvg-country="US" group-title="4 Sports EN",SportsGrid [1080p]
 https://sportsgrid-tribal.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Stadium.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/db907b01a5d01175.png" tvg-country="US" group-title="4 Sports EN",Stadium [1080p]
@@ -685,6 +689,8 @@ https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8
 https://goccn.cloud/hls/amanitv/index.m3u8
 #EXTINF:-1 tvg-id="BAMTV.be" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6ee974d3790e8593.png" tvg-country="BE" group-title="Culture FR",BAM-TV
 https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8
+#EXTINF:-1 tvg-id="DreamChannel.cm" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7e2652a125abca0c.png" tvg-country="CM" group-title="Culture FR",Dream Channel [1080p]
+https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8
 #EXTINF:-1 tvg-id="Evtele.cg" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/49469cbd97823991.png" tvg-country="CG" group-title="Culture FR",Ev-tele [720p]
 https://playtv4k.live/live/EVTELE/index.m3u8
 #EXTINF:-1 tvg-id="KajouTV.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/366f6a47f5be30ef.png" tvg-country="US" group-title="Culture FR",Kajou TV [720p] {Not 24/7}
