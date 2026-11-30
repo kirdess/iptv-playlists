@@ -4202,12 +4202,12 @@
 {
 "key": "CanalPlus.fr@SD",
 "id": "CanalPlus.fr",
-"name": "Canal+",
+"name": "Canal+ [1080p]",
 "plain": "Canal+",
 "group": "Divertissement FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d5a27bf85deecd08.png",
 "logo_src": "https://i.imgur.com/5HcyMnW.png",
-"url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F4177424223ffc540a587de",
+"url": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de",
 "referrer": null,
 "user_agent": null
 },
@@ -5060,6 +5060,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/489ef5a54d992389.png",
 "logo_src": "https://i.imgur.com/cQWNh3L.png",
 "url": "https://10gb1.acangroup.org:1929/crtv/crtv_all/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "DaabaaruTV.bj@SD",
+"id": "DaabaaruTV.bj",
+"name": "Daabaaru TV [1080p]",
+"plain": "Daabaaru TV",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4e492fe6b5152bb0.png",
+"logo_src": "https://i.imgur.com/G4niWUp.png",
+"url": "https://tv.daabaaru.bj/hls/live.m3u8",
 "referrer": null,
 "user_agent": null
 },
