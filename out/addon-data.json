@@ -276,6 +276,18 @@
 "user_agent": null
 },
 {
+"key": "IBMSoulTV.gn@SD",
+"id": "IBMSoulTV.gn",
+"name": "IBM Soul TV [1080p]",
+"plain": "IBM Soul TV",
+"group": "1 Films FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4bc498405a529dda.png",
+"logo_src": "https://i.imgur.com/k8QBM5W.png",
+"url": "https://playtv4k.live/live/ibmsoultv/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "LollywoodHDTV.cd@SD",
 "id": "LollywoodHDTV.cd",
 "name": "Lollywood HD TV",
@@ -1010,12 +1022,12 @@
 {
 "key": "DAZNCombat.uk@SD",
 "id": "DAZNCombat.uk",
-"name": "DAZN Combat",
+"name": "DAZN Combat [684p]",
 "plain": "DAZN Combat",
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/220827cb4941f7ec.png",
 "logo_src": "https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png",
-"url": "https://jmp2.uk/plu-64805922536e0c0008a1a1e6.m3u8",
+"url": "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -1363,7 +1375,7 @@
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/41674d77437c0fb5.png",
 "logo_src": "https://assets.antenaplay.ro/2024/02/23/XUKfJwir4MxNeP4nHtG7.png",
-"url": "https://stream1.antenaplay.ro/promo/formula-1-qatar-27-2911/chunklist.m3u8",
+"url": "https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -1747,7 +1759,7 @@
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/187f3c546af53303.png",
 "logo_src": "https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png",
-"url": "https://stream1.antenaplay.ro/promo/nhl-2911/chunklist.m3u8",
+"url": "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -2292,102 +2304,6 @@
 "user_agent": null
 },
 {
-"key": "SkySport1.nz@SD",
-"id": "SkySport1.nz",
-"name": "Sky Sport 1",
-"plain": "Sky Sport 1",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c200c2204625e1ac.png",
-"logo_src": "https://i.imgur.com/ThJHEuN.png",
-"url": "http://37.49.224.5/stream/44/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "SkySport2.nz@SD",
-"id": "SkySport2.nz",
-"name": "Sky Sport 2",
-"plain": "Sky Sport 2",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/82ba29c963cf9819.png",
-"logo_src": "https://i.imgur.com/cu8yB69.png",
-"url": "http://37.49.224.5/stream/45/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "SkySport3.nz@SD",
-"id": "SkySport3.nz",
-"name": "Sky Sport 3",
-"plain": "Sky Sport 3",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f2daf9ff6f2cc278.png",
-"logo_src": "https://i.imgur.com/XYp3Ua3.png",
-"url": "http://37.49.224.5/stream/46/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "SkySport4.nz@SD",
-"id": "SkySport4.nz",
-"name": "Sky Sport 4",
-"plain": "Sky Sport 4",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/1a119d41bc2769b8.png",
-"logo_src": "https://i.imgur.com/KUXs7SQ.png",
-"url": "http://37.49.224.5/stream/51/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "SkySport7.nz@SD",
-"id": "SkySport7.nz",
-"name": "Sky Sport 7",
-"plain": "Sky Sport 7",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/aca5170aa0aec1ad.png",
-"logo_src": "https://i.imgur.com/iuTNWh4.png",
-"url": "http://37.49.224.5/stream/50/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "SkySport8.nz@SD",
-"id": "SkySport8.nz",
-"name": "Sky Sport 8",
-"plain": "Sky Sport 8",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/1e6667f8326bbe8e.png",
-"logo_src": "https://i.imgur.com/8YjqlRv.png",
-"url": "http://37.49.224.5/stream/70/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "SkySport9.nz@SD",
-"id": "SkySport9.nz",
-"name": "Sky Sport 9",
-"plain": "Sky Sport 9",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ac23980a59ae53a6.png",
-"logo_src": "https://i.imgur.com/9fLRHSg.png",
-"url": "http://37.49.224.5/stream/52/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "SkySportSelect.nz@SD",
-"id": "SkySportSelect.nz",
-"name": "Sky Sport Select",
-"plain": "Sky Sport Select",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/2b1503852cfab774.png",
-"logo_src": "https://i.imgur.com/6x2anTA.png",
-"url": "http://37.49.224.5/stream/53/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "SkySportsF1.uk@SD",
 "id": "SkySportsF1.uk",
 "name": "Sky Sports F1 [720p]",
@@ -2676,54 +2592,6 @@
 "user_agent": null
 },
 {
-"key": "TNTSports1.uk@SD",
-"id": "TNTSports1.uk",
-"name": "TNT Sports 1",
-"plain": "TNT Sports 1",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ca65ac749b3415f2.png",
-"logo_src": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-1-uk.png?raw=true",
-"url": "http://37.49.224.5/stream/1/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "TNTSports2.uk@SD",
-"id": "TNTSports2.uk",
-"name": "TNT Sports 2",
-"plain": "TNT Sports 2",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c40b525b7399c7c1.png",
-"logo_src": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-2-uk.png?raw=true",
-"url": "http://37.49.224.5/stream/2/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "TNTSports3.uk@SD",
-"id": "TNTSports3.uk",
-"name": "TNT Sports 3",
-"plain": "TNT Sports 3",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c3f66bd5d3e77b4e.png",
-"logo_src": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-3-uk.png?raw=true",
-"url": "http://37.49.224.5/stream/3/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "TNTSports4.uk@SD",
-"id": "TNTSports4.uk",
-"name": "TNT Sports 4",
-"plain": "TNT Sports 4",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8ab1ed7a862184b0.png",
-"logo_src": "https://github.com/tv-logo/tv-logos/blob/main/countries/united-kingdom/tnt-sports-4-uk.png?raw=true",
-"url": "http://37.49.224.5/stream/4/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "TraceSportStars.fr@SD",
 "id": "TraceSportStars.fr",
 "name": "Trace Sport Stars (SD)",
@@ -2882,12 +2750,12 @@
 {
 "key": "VoyoEvents.ro@SD",
 "id": "VoyoEvents.ro",
-"name": "Voyo Events [576i] {Not 24/7}",
+"name": "Voyo Events {Not 24/7}",
 "plain": "Voyo Events",
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8a12fab8721ed70a.png",
 "logo_src": "https://static.wikia.nocookie.net/logopedia/images/d/df/Voyo_2026.svg/revision/latest/scale-to-width-down/1000?cb=20261006171646",
-"url": "http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-ro-protv-plus5/live_fullhd?offsetSeconds=0",
+"url": "http://89.45.22.101:8011/play/a001/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -2978,12 +2846,12 @@
 {
 "key": "DAZNCombat.uk@SD",
 "id": "DAZNCombat.uk",
-"name": "DAZN Combat",
+"name": "DAZN Combat [684p]",
 "plain": "DAZN Combat",
 "group": "5 Sports de combat",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/220827cb4941f7ec.png",
 "logo_src": "https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png",
-"url": "https://jmp2.uk/plu-64805922536e0c0008a1a1e6.m3u8",
+"url": "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -4010,12 +3878,24 @@
 {
 "key": "BAMTV.be@SD",
 "id": "BAMTV.be",
-"name": "BAM-TV",
+"name": "BAM-TV [1080p]",
 "plain": "BAM-TV",
 "group": "Culture FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6ee974d3790e8593.png",
 "logo_src": "https://i.imgur.com/9UmR6cs.png",
-"url": "https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8",
+"url": "https://bamlive.tv/hls/bamtv.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "ChineMerveille.cn@SD",
+"id": "ChineMerveille.cn",
+"name": "Chine Merveille [1080p]",
+"plain": "Chine Merveille",
+"group": "Culture FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e4ea66faf6e6b97e.png",
+"logo_src": "https://i.imgur.com/FlbLRC4.png",
+"url": "https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -4332,6 +4212,18 @@
 "user_agent": null
 },
 {
+"key": "GuineeTV1.gn@SD",
+"id": "GuineeTV1.gn",
+"name": "Guinee TV1 [1080p]",
+"plain": "Guinee TV1",
+"group": "Divertissement FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/089e45090b2af0c1.png",
+"logo_src": "https://i.imgur.com/X1AUjHr.png",
+"url": "https://playtv4k.live/live/gtv1/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "KC2.rw@SD",
 "id": "KC2.rw",
 "name": "KC2 [720p] {Not 24/7}",
@@ -4640,6 +4532,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9dbc801809d64b64.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png",
 "url": "https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "ChineMerveille.cn@SD",
+"id": "ChineMerveille.cn",
+"name": "Chine Merveille [1080p]",
+"plain": "Chine Merveille",
+"group": "Documentaires FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e4ea66faf6e6b97e.png",
+"logo_src": "https://i.imgur.com/FlbLRC4.png",
+"url": "https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -5040,6 +4944,18 @@
 "user_agent": null
 },
 {
+"key": "CaviTV.gn@SD",
+"id": "CaviTV.gn",
+"name": "Cavi TV [1080p]",
+"plain": "Cavi TV",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3193f989da4bef11.png",
+"logo_src": "https://i.imgur.com/kwXzUwd.png",
+"url": "https://broadlio.com/hls/tv/cavi-tv.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "CNMTV.sn@SD",
 "id": "CNMTV.sn",
 "name": "CNM TV [720p] {Not 24/7}",
@@ -5240,6 +5156,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ad82ce49ee6dbc45.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/France_5_2018.svg/960px-France_5_2018.svg.png",
 "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "GMDTV.gn@SD",
+"id": "GMDTV.gn",
+"name": "GMD TV [1080p]",
+"plain": "GMD TV",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f3caa34e35ca4b92.png",
+"logo_src": "https://i.imgur.com/RpBi6GM.png",
+"url": "https://srv1964792.hstgr.cloud/tv/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -5906,12 +5834,12 @@
 {
 "key": "TNTV.pf@SD",
 "id": "TNTV.pf",
-"name": "TNTV [1080p]",
+"name": "TNTV [720p] {Not 24/7}",
 "plain": "TNTV",
 "group": "Généraliste FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/dd5a048edab625a6.png",
 "logo_src": "https://i.imgur.com/e5eVHam.png",
-"url": "https://tntv-samsung-fr.amagi.tv/playlist.m3u8",
+"url": "https://bcovlive-a.akamaihd.net/34b9e8a6345d4ee8acb351730d1dbe89/us-west-2/5816339219001/playlist.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -6492,18 +6420,6 @@
 "user_agent": null
 },
 {
-"key": "FilinfoTV.bf@SD",
-"id": "FilinfoTV.bf",
-"name": "Filinfo TV [1080p]",
-"plain": "Filinfo TV",
-"group": "Infos FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/039643c109cc4a9d.png",
-"logo_src": "https://i.imgur.com/KG93Tvn.png",
-"url": "https://d2iqjnqfr8pv3b.cloudfront.net/out/v1/d09d2fc718404cd8bccd3eba2444dd70/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "ForYouTV.cm@SD",
 "id": "ForYouTV.cm",
 "name": "For You TV",
@@ -6590,12 +6506,12 @@
 {
 "key": "ICONETV.bj@SD",
 "id": "ICONETV.bj",
-"name": "ICONE TV",
+"name": "ICONE TV [1080p]",
 "plain": "ICONE TV",
 "group": "Infos FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c662f849f102ad05.png",
 "logo_src": "https://i.imgur.com/Aws11wj.jpeg",
-"url": "https://lecteur.iconetv.bj/hls/stream.m3u8",
+"url": "https://lecteur.iconetv.bj/hls/live/streamafrika.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -7196,6 +7112,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/98ca35a1a479b88e.png",
 "logo_src": "https://i.imgur.com/Fykhzxh.jpg",
 "url": "https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "AirConnectTV.fr@SD",
+"id": "AirConnectTV.fr",
+"name": "Air Connect TV [576p]",
+"plain": "Air Connect TV",
+"group": "Musique FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/65378cc59c3b5fb0.png",
+"logo_src": "https://airconnectradio.com/img/ac-grand-rouge.png",
+"url": "https://tv.airconnectradio.com/live.m3u8",
 "referrer": null,
 "user_agent": null
 },

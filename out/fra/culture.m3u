@@ -5,8 +5,10 @@ https://video1.getstreamhosting.com:1936/8306/8306/playlist.m3u8
 https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8
 #EXTINF:-1 tvg-id="AmaniTV.sn" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4a4592baa71919a5.png" tvg-country="SN" group-title="Culture",Amani TV [1080p] {Not 24/7}
 https://goccn.cloud/hls/amanitv/index.m3u8
-#EXTINF:-1 tvg-id="BAMTV.be" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6ee974d3790e8593.png" tvg-country="BE" group-title="Culture",BAM-TV
-https://belafrikamediatv.vedge.infomaniak.com/livecast/ik:belafrikamediatv/manifest.m3u8
+#EXTINF:-1 tvg-id="BAMTV.be" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6ee974d3790e8593.png" tvg-country="BE" group-title="Culture",BAM-TV [1080p]
+https://bamlive.tv/hls/bamtv.m3u8
+#EXTINF:-1 tvg-id="ChineMerveille.cn" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e4ea66faf6e6b97e.png" tvg-country="CN" group-title="Culture",Chine Merveille [1080p]
+https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
 #EXTINF:-1 tvg-id="DreamChannel.cm" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7e2652a125abca0c.png" tvg-country="CM" group-title="Culture",Dream Channel [1080p]
 https://webtv.dreamtv.cm/memfs/e4f1dd84-8a47-4164-add4-d024efd9a1fa.m3u8
 #EXTINF:-1 tvg-id="Evtele.cg" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/49469cbd97823991.png" tvg-country="CG" group-title="Culture",Ev-tele [720p]

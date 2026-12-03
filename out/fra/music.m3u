@@ -1,6 +1,8 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/kirdess/iptv-playlists/epg/guide.xml.gz" x-tvg-url="https://raw.githubusercontent.com/kirdess/iptv-playlists/epg/guide.xml.gz"
 #EXTINF:-1 tvg-id="A2iMusic.sn" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/98ca35a1a479b88e.png" tvg-country="SN" group-title="Musique",A2i Music [720p] {Not 24/7}
 https://stream.sen-gt.com/A2iMusic/myStream/playlist.m3u8
+#EXTINF:-1 tvg-id="AirConnectTV.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/65378cc59c3b5fb0.png" tvg-country="FR" group-title="Musique",Air Connect TV [576p]
+https://tv.airconnectradio.com/live.m3u8
 #EXTINF:-1 tvg-id="BelRTL.be" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/72f588950504e437.png" tvg-country="BE" group-title="Musique",Bel RTL [1080p]
 https://bel-live-hls.akamaized.net/hls/live/2038650/BEL-Live-HLS/master.m3u8
 #EXTINF:-1 tvg-id="BPXTVRadio.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/65853f58566ed929.png" tvg-country="US" group-title="Musique",BPX TV Radio [720p]
