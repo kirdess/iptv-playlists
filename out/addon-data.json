@@ -1680,6 +1680,18 @@
 "user_agent": null
 },
 {
+"key": "MpiraTV.mw@SD",
+"id": "MpiraTV.mw",
+"name": "Mpira TV [1080p]",
+"plain": "Mpira TV",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/afb0a2a3f456ee41.png",
+"logo_src": "https://i.imgur.com/n9RQLIM.jpg",
+"url": "https://dm5q5evajzvnz.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-svz5xbnmxjdsz/93a2b497-526d-4838-8e13-a059766eecb5/0.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "MUTV.uk@SD",
 "id": "MUTV.uk",
 "name": "MUTV [720p]",
