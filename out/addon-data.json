@@ -2076,18 +2076,6 @@
 "user_agent": null
 },
 {
-"key": "Racingcom.au@SD",
-"id": "Racingcom.au",
-"name": "Racing.com [720p]",
-"plain": "Racing.com",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d1230e06a9aa7151.png",
-"logo_src": "https://i.imgur.com/Q55HX1O.png",
-"url": "https://racingvic-i.akamaized.net/hls/live/598695/racingvic/index1500.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "RallyTV.us@SD",
 "id": "RallyTV.us",
 "name": "Rally TV [1080p]",
@@ -2314,6 +2302,18 @@
 "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8",
 "referrer": "https://stmify.com/",
 "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
+},
+{
+"key": "SkySportsFootball.uk@SD",
+"id": "SkySportsFootball.uk",
+"name": "Sky Sports Football",
+"plain": "Sky Sports Football",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/40c136f89a020dcb.png",
+"logo_src": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png",
+"url": "https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts",
+"referrer": null,
+"user_agent": null
 },
 {
 "key": "SkySportsNews.uk@SD",
@@ -4032,18 +4032,6 @@
 "user_agent": null
 },
 {
-"key": "13emeRue.fr@SD",
-"id": "13emeRue.fr",
-"name": "13eme Rue",
-"plain": "13eme Rue",
-"group": "Divertissement FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/fb5f6c9a55a7cb69.png",
-"logo_src": "https://i.imgur.com/k0DCMTL.png",
-"url": "http://192.99.186.30/stream/251/index.m3u8",
-"referrer": null,
-"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-},
-{
 "key": "6ter.fr@SD",
 "id": "6ter.fr",
 "name": "6ter [720p]",
@@ -5048,6 +5036,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/521114b394937b51.png",
 "logo_src": "https://i.imgur.com/rGbTvtZ.png",
 "url": "https://vps122407.serveur-vps.net/hls/drtv.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "EchoroukTV.dz@SD",
+"id": "EchoroukTV.dz",
+"name": "Echorouk TV [1080p]",
+"plain": "Echorouk TV",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5d131061f08e5462.png",
+"logo_src": "https://i.imgur.com/33rf7KV.png",
+"url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -6392,6 +6392,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c7cdbc61c7106b2f.png",
 "logo_src": "https://i.imgur.com/5CshVf9.png",
 "url": "https://live1.acangroup.org:1929/publiclive/crtv_news/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "EnnaharTV.dz@SD",
+"id": "EnnaharTV.dz",
+"name": "Ennahar TV [1080p]",
+"plain": "Ennahar TV",
+"group": "Infos FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d4c4ad56a96a327a.png",
+"logo_src": "https://i.imgur.com/C0TCA1s.png",
+"url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
