@@ -200,6 +200,8 @@ http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6879f41192b73002.png" tvg-country="FR" group-title="4 Sports EN",Eurosport
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
 http://103.253.74.210:7070/stream/122/index.m3u8
+#EXTINF:-1 tvg-id="Eurosport.no" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6988126d092bb6b7.png" tvg-country="NO" group-title="4 Sports EN",Eurosport
+https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485
 #EXTINF:-1 tvg-id="Eurosport1.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4d386824c55a36aa.png" tvg-country="FR" group-title="4 Sports EN",Eurosport 1 (UK) [720p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurosport2.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9258b96c7f06b638.png" tvg-country="FR" group-title="4 Sports EN",Eurosport 2 (UK) [540p]
@@ -311,6 +313,8 @@ https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
 http://162.250.201.58:6211/pk/ONEGOLF/index.m3u8
 #EXTINF:-1 tvg-id="Overtime.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d98dd5c07cad8c89.png" tvg-country="US" group-title="4 Sports EN",Overtime [1080p]
 https://d1a8aq6t30gkqj.cloudfront.net/v1/amc_overtime_1/samsungheadend_us/latest/main/hls/playlist_hd.m3u8
+#EXTINF:-1 tvg-id="Pac12Insider.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/861c23e7bcf3ef42.png" tvg-country="US" group-title="4 Sports EN",Pac-12 Insider [1080p]
+https://pac12-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PBRRidePass.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ab9b3fda211e1768.png" tvg-country="US" group-title="4 Sports EN",PBR RidePass [720p]
 https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8
 #EXTINF:-1 tvg-id="PFLMMA.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/58db69c03ab33c89.png" tvg-country="US" group-title="4 Sports EN",PFL MMA [720p]
@@ -371,8 +375,6 @@ https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 https://freecast-lukentvlive.vgcdn.net/out/v1/a4f31f297fc5440f814bd2cffd77e689/index.m3u8
 #EXTINF:-1 tvg-id="RightNowTV.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/1f22404fc79c5472.png" tvg-country="US" group-title="4 Sports EN",Right Now TV [720p]
 https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="SSport2.tr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/bfb8f2b76c423a05.png" tvg-country="TR" group-title="4 Sports EN",S Sport 2
-https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8
 #EXTINF:-1 tvg-id="SetantaSports1Eurasia.ie" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7e0d6963d760ca84.png" tvg-country="IE" group-title="4 Sports EN",Setanta Sports 1 Eurasia [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/234/index.m3u8
@@ -693,6 +695,8 @@ https://136044159.r.cdnsun.net/storychannel.m3u8
 https://zkpywrbgdbeg-hls-live.mariatvcdn.it/teleradiopace2/254c9b5c52a73a94ef0f6169cbd05dc2.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="zenith.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7884de3330b6b98e.png" tvg-country="FR" group-title="Culture FR",zenith [1080p]
 https://live.azenagroup.com/zenith/index.ll.m3u8
+#EXTINF:-1 tvg-id="13emeRue.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/fb5f6c9a55a7cb69.png" tvg-country="FR" group-title="Divertissement FR",13eme Rue [1080p]
+http://92.5.166.217:3000/direct/1295685361
 #EXTINF:-1 tvg-id="6ter.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/59fc4296650d1b57.png" tvg-country="FR" group-title="Divertissement FR",6ter [720p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="AB1.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/2a334d09233dde59.png" tvg-country="FR" group-title="Divertissement FR",AB1 [720p]
@@ -1002,8 +1006,6 @@ http://tv.streambox.fr/live/testlivestream/testlivestream/13.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TNH.ht" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c4f11de32ee6e0b9.png" tvg-country="HT" group-title="Généraliste FR",TNH [720p]
 https://bozztv.com/dvrfl03/hdirect/hdirect-telecaraibes/index.m3u8
-#EXTINF:-1 tvg-id="TNTV.pf" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/dd5a048edab625a6.png" tvg-country="PF" group-title="Généraliste FR",TNTV [720p] {Not 24/7}
-https://bcovlive-a.akamaihd.net/34b9e8a6345d4ee8acb351730d1dbe89/us-west-2/5816339219001/playlist.m3u8
 #EXTINF:-1 tvg-id="Turkmenistan.tm" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/aa28a785f591b156.png" tvg-country="TM" group-title="Généraliste FR",Turkmenistan [406p] {Not 24/7}
 https://alpha.tv.online.tm/hls/ch007.m3u8
 #EXTINF:-1 tvg-id="TVAlsace.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/892e5ef53c2b57d6.png" tvg-country="FR" group-title="Généraliste FR",TV Alsace [1080p]
@@ -1178,6 +1180,8 @@ http://41.205.93.154/BOOMERANG/index.m3u8
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b
 #EXTINF:-1 tvg-id="DetectiveConan.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5a23edd3ac58e05b.png" tvg-country="US" group-title="Jeunesse FR",Detective Conan (France) [720p]
 https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.be" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4f2141990f69df99.png" tvg-country="BE" group-title="Jeunesse FR",Disney Channel
+http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
 #EXTINF:-1 tvg-id="DisneyChannel.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4f2141990f69df99.png" tvg-country="FR" group-title="Jeunesse FR",Disney Channel
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5
 #EXTINF:-1 tvg-id="France4.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/03b538478223e3ed.png" tvg-country="FR" group-title="Jeunesse FR",France 4 [1080p]

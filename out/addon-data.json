@@ -1164,6 +1164,18 @@
 "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
 },
 {
+"key": "Eurosport.no@SD",
+"id": "Eurosport.no",
+"name": "Eurosport",
+"plain": "Eurosport",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6988126d092bb6b7.png",
+"logo_src": "https://i.imgur.com/zrvkTRL.png",
+"url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "Eurosport1.fr@UK",
 "id": "Eurosport1.fr",
 "name": "Eurosport 1 (UK) [720p]",
@@ -1824,6 +1836,18 @@
 "user_agent": null
 },
 {
+"key": "Pac12Insider.us@SD",
+"id": "Pac12Insider.us",
+"name": "Pac-12 Insider [1080p]",
+"plain": "Pac-12 Insider",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/861c23e7bcf3ef42.png",
+"logo_src": "https://i.imgur.com/736QREy.png",
+"url": "https://pac12-firetv.amagi.tv/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "PBRRidePass.us@SD",
 "id": "PBRRidePass.us",
 "name": "PBR RidePass [720p]",
@@ -2180,18 +2204,6 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/1f22404fc79c5472.png",
 "logo_src": "https://i.imgur.com/OxbIla4.png",
 "url": "https://a-cdn.klowdtv.com/live2/rightnowtv_720p/playlist.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "SSport2.tr@SD",
-"id": "SSport2.tr",
-"name": "S Sport 2",
-"plain": "S Sport 2",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/bfb8f2b76c423a05.png",
-"logo_src": "https://i.imgur.com/2jIItAy.png",
-"url": "https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -4032,6 +4044,18 @@
 "user_agent": null
 },
 {
+"key": "13emeRue.fr@SD",
+"id": "13emeRue.fr",
+"name": "13eme Rue [1080p]",
+"plain": "13eme Rue",
+"group": "Divertissement FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/fb5f6c9a55a7cb69.png",
+"logo_src": "https://i.imgur.com/k0DCMTL.png",
+"url": "http://92.5.166.217:3000/direct/1295685361",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "6ter.fr@SD",
 "id": "6ter.fr",
 "name": "6ter [720p]",
@@ -5832,18 +5856,6 @@
 "user_agent": null
 },
 {
-"key": "TNTV.pf@SD",
-"id": "TNTV.pf",
-"name": "TNTV [720p] {Not 24/7}",
-"plain": "TNTV",
-"group": "Généraliste FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/dd5a048edab625a6.png",
-"logo_src": "https://i.imgur.com/e5eVHam.png",
-"url": "https://bcovlive-a.akamaihd.net/34b9e8a6345d4ee8acb351730d1dbe89/us-west-2/5816339219001/playlist.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "Turkmenistan.tm@SD",
 "id": "Turkmenistan.tm",
 "name": "Turkmenistan [406p] {Not 24/7}",
@@ -6812,6 +6824,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5a23edd3ac58e05b.png",
 "logo_src": "https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG.png?w=512",
 "url": "https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "DisneyChannel.be@SD",
+"id": "DisneyChannel.be",
+"name": "Disney Channel",
+"plain": "Disney Channel",
+"group": "Jeunesse FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4f2141990f69df99.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+"url": "http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass",
 "referrer": null,
 "user_agent": null
 },
