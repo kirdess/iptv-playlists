@@ -9,6 +9,8 @@ https://d12a2vxqkkh1bo.cloudfront.net/hls/main.m3u8
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 #EXTINF:-1 tvg-id="FightBox.nl" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/625904f9aed1b006.png" tvg-country="NL" group-title="Sports de combat",FightBox (Poland) [576i]
 http://92.114.85.87:8003/play/a00b/index.m3u8
+#EXTINF:-1 tvg-id="FightBox.nl" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/625904f9aed1b006.png" tvg-country="NL" group-title="Sports de combat",FightBox (Rossiya)
+http://194.213.121.1:4321/udp/228.0.0.229:1234
 #EXTINF:-1 tvg-id="FightBox.nl" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/625904f9aed1b006.png" tvg-country="NL" group-title="Sports de combat",FightBox [720p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 https://webtvstream.bhtelecom.ba/fightbox.m3u8
