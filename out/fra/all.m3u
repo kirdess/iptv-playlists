@@ -54,6 +54,8 @@ https://video1.getstreamhosting.com:1936/8306/8306/playlist.m3u8
 https://streamtv.cmediahosthosting.net:3836/live/myafroculturelive.m3u8
 #EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5d29505f100c2132.png" tvg-country="TR" group-title="Généraliste",Afroturk TV [1080p]
 https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+#EXTINF:-1 tvg-id="AhlouSunnahTV.sn" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/46a72fe2d995b024.png" tvg-country="SN" group-title="Religion",Ahlou Sunnah TV
+https://tv.sunnahmediagroupe.com/index.m3u8
 #EXTINF:-1 tvg-id="AirConnectTV.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/65378cc59c3b5fb0.png" tvg-country="FR" group-title="Musique",Air Connect TV [576p]
 https://tv.airconnectradio.com/live.m3u8
 #EXTINF:-1 tvg-id="AL24News.dz" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a4130541a9f8db6b.png" tvg-country="DZ" group-title="Infos",AL24 News
@@ -802,6 +804,8 @@ https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/dbe59037-07a0-4f1
 https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 tvg-id="StoryChannelTV.ma" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9502a06bdba35dd1.png" tvg-country="MA" group-title="Culture",StoryChannel TV [720p]
 https://136044159.r.cdnsun.net/storychannel.m3u8
+#EXTINF:-1 tvg-id="Sud1ere.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/dc2992c9eac9b6a5.png" tvg-country="FR" group-title="Autres",Sud1ere [1080p]
+https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8
 #EXTINF:-1 tvg-id="SunuLabelTV.sn" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/91c8c10d24176734.png" tvg-country="SN" group-title="Infos",SunuLabel TV [480p] {Not 24/7}
 https://live3.acangroup.org:1929/publiclive/sunulabel/playlist.m3u8
 #EXTINF:-1 tvg-id="T18.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/862dd5513a5a7685.png" tvg-country="FR" group-title="Généraliste",T18 [1080p]

@@ -1416,18 +1416,6 @@
 "user_agent": null
 },
 {
-"key": "Formula1AntenaPlay.ro@SD",
-"id": "Formula1AntenaPlay.ro",
-"name": "Formula 1 AntenaPlay [576p] {Not 24/7}",
-"plain": "Formula 1 AntenaPlay",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/41674d77437c0fb5.png",
-"logo_src": "https://assets.antenaplay.ro/2024/02/23/XUKfJwir4MxNeP4nHtG7.png",
-"url": "https://stream1.antenaplay.ro/promo/formula-1-abu-dhabi-04-0612/chunklist.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "FoxDeportes.us@SD",
 "id": "FoxDeportes.us",
 "name": "Fox Deportes [720p]",
@@ -1814,12 +1802,12 @@
 {
 "key": "NHLAntenaPlay.ro@SD",
 "id": "NHLAntenaPlay.ro",
-"name": "NHL AntenaPlay [576p] {Not 24/7}",
+"name": "NHL AntenaPlay [576i] {Not 24/7}",
 "plain": "NHL AntenaPlay",
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/187f3c546af53303.png",
 "logo_src": "https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png",
-"url": "https://stream1.antenaplay.ro/promo/nhl-05-0612/chunklist.m3u8",
+"url": "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -2760,6 +2748,18 @@
 "user_agent": null
 },
 {
+"key": "WSport.za@SD",
+"id": "WSport.za",
+"name": "W-Sport",
+"plain": "W-Sport",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/bc2e4e3718bdb838.png",
+"logo_src": "https://i.imgur.com/K4GDwMp.png",
+"url": "http://88.212.7.14/live/wsport_atk/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "Willow.us@SD",
 "id": "Willow.us",
 "name": "Willow [720p]",
@@ -3488,6 +3488,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/42f3232768c1871d.png",
 "logo_src": "https://i.imgur.com/V8wRRg5.png",
 "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "Sud1ere.fr@SD",
+"id": "Sud1ere.fr",
+"name": "Sud1ere [1080p]",
+"plain": "Sud1ere",
+"group": "Autres FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/dc2992c9eac9b6a5.png",
+"logo_src": "https://i.imgur.com/kBlGH1K.png",
+"url": "https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -7796,6 +7808,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/90e18e8da36fc50c.png",
 "logo_src": "https://i.imgur.com/SYugK7Y.png",
 "url": "https://ssh101stream.ssh101.com/akamaissh101/ssh101/actvstream/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "AhlouSunnahTV.sn@SD",
+"id": "AhlouSunnahTV.sn",
+"name": "Ahlou Sunnah TV",
+"plain": "Ahlou Sunnah TV",
+"group": "Religion FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/46a72fe2d995b024.png",
+"logo_src": "https://sunnahmediagroupe.com/logo.webp",
+"url": "https://tv.sunnahmediagroupe.com/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
