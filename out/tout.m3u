@@ -42,9 +42,6 @@ https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/
 https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8
 #EXTINF:-1 tvg-id="CinePlusClassic.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3624e5914a350461.png" tvg-country="FR" group-title="1 Films FR",Cine+ Classic [1080p]
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
-#EXTINF:-1 tvg-id="CinePlusFrisson.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/716e8fb0274079a9.png" tvg-country="FR" group-title="1 Films FR",Cine+ Frisson [1080p]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
-http://99.27.51.147:8080/CineFrisson/index.m3u8
 #EXTINF:-1 tvg-id="EmotionL.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/697c5116890dc4c0.png" tvg-country="FR" group-title="1 Films FR",Emotion L [1080p]
 https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-id="IBMSoulTV.gn" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4bc498405a529dda.png" tvg-country="GN" group-title="1 Films FR",IBM Soul TV [1080p]
@@ -290,7 +287,7 @@ https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8
 #EXTINF:-1 tvg-id="MMATV.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/aac5f6c829ccec96.png" tvg-country="US" group-title="4 Sports EN",MMA TV [576p]
 http://31.148.48.15/M1_Global/index.m3u8
 #EXTINF:-1 tvg-id="MMATVcom.ru" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a5628e35a6513b84.png" tvg-country="RU" group-title="4 Sports EN",MMA-TV.com [1080p]
-https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8
+https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 #EXTINF:-1 tvg-id="MonsterJam.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/466fb48adb24e647.png" tvg-country="US" group-title="4 Sports EN",Monster Jam [1080p]
 https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="MpiraTV.mw" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/afb0a2a3f456ee41.png" tvg-country="MW" group-title="4 Sports EN",Mpira TV [1080p]
@@ -471,8 +468,6 @@ https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
 https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
 #EXTINF:-1 tvg-id="USANetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/1949619fa3a22bb4.png" tvg-country="US" group-title="4 Sports EN",USA Network [720p]
 http://200.32.231.178/USA_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="VoyoEvents.ro" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8a12fab8721ed70a.png" tvg-country="RO" group-title="4 Sports EN",Voyo Events {Not 24/7}
-http://89.45.22.101:8011/play/a001/index.m3u8
 #EXTINF:-1 tvg-id="WSport.za" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/bc2e4e3718bdb838.png" tvg-country="ZA" group-title="4 Sports EN",W-Sport
 http://88.212.7.14/live/wsport_atk/index.m3u8
 #EXTINF:-1 tvg-id="Willow.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c11979555a24a321.png" tvg-country="US" group-title="4 Sports EN",Willow [720p]
@@ -507,7 +502,7 @@ https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 #EXTINF:-1 tvg-id="MMATV.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/aac5f6c829ccec96.png" tvg-country="US" group-title="5 Sports de combat",MMA TV [576p]
 http://31.148.48.15/M1_Global/index.m3u8
 #EXTINF:-1 tvg-id="MMATVcom.ru" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a5628e35a6513b84.png" tvg-country="RU" group-title="5 Sports de combat",MMA-TV.com [1080p]
-https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8
+https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 #EXTINF:-1 tvg-id="PersianaFight.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/b2469b239bb6a17e.png" tvg-country="FR" group-title="5 Sports de combat",Persiana Fight
 https://fighthls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PFLMMA.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/58db69c03ab33c89.png" tvg-country="US" group-title="5 Sports de combat",PFL MMA [720p]
@@ -608,8 +603,6 @@ https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/2f00284b/index.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TFX.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d14a137ac35e5e74.png" tvg-country="FR" group-title="Autres FR",TFX [1080p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="Tipik.be" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a646020cd9dd0ab6.png" tvg-country="BE" group-title="Autres FR",Tipik [1080p]
-http://41.205.93.154/TIPIK/index.m3u8
 #EXTINF:-1 tvg-id="TiVi5Monde.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3174ceca70314049.png" tvg-country="FR" group-title="Autres FR",TiVi5 Monde {Geo-blocked}
 https://ott.tv5monde.com/Content/HLS/Live/channel(tivi5)/variant.m3u8
 #EXTINF:-1 tvg-id="ToutelHistoire.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5c0b8424efbbc997.png" tvg-country="FR" group-title="Autres FR",Toute l'Histoire [720p]
@@ -702,8 +695,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ab1/live.livx/playlist.m3u8
 http://5.180.164.197:8080/ARTEFR/index.m3u8
 #EXTINF:-1 tvg-id="CStar.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/adc61c7985da65e6.png" tvg-country="FR" group-title="Divertissement FR",C Star [720p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalPlus.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d5a27bf85deecd08.png" tvg-country="FR" group-title="Divertissement FR",Canal+ [1080p]
-https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de
 #EXTINF:-1 tvg-id="Carac1.ch" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3faa10596c659d0d.png" tvg-country="CH" group-title="Divertissement FR",Carac 1 [1080p]
 https://edge13.vedge.infomaniak.com/livecast/ik:event/manifest.m3u8
 #EXTINF:-1 tvg-id="Carac2.ch" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ed49c6b4a575810f.png" tvg-country="CH" group-title="Divertissement FR",Carac 2 [1080p]
@@ -718,9 +709,6 @@ https://lfmmd.vedge.infomaniak.com/livecast/ik:carac5/manifest.m3u8
 https://kali.vdopanel.com:3660/live/vj6jlam1rlive.m3u8
 #EXTINF:-1 tvg-id="D3TV.ml" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/29579897bf75f6f0.png" tvg-country="ML" group-title="Divertissement FR",D3 TV [720p]
 https://lbgo.bozztv.com/ssh101/ssh101/d3tvnet/playlist.m3u8
-#EXTINF:-1 tvg-id="DiscoveryChannel.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/bace419ca482c30c.png" tvg-country="FR" group-title="Divertissement FR",Discovery Channel
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://192.99.186.30/stream/68/index.m3u8
 #EXTINF:-1 tvg-id="EVITV.cd" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8946afe832ed7208.png" tvg-country="CD" group-title="Divertissement FR",EVI TV [720p]
 https://mistserver.evi-tv.com/hls/evi_tv_live/index.m3u8
 #EXTINF:-1 tvg-id="GuineeTV1.gn" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/089e45090b2af0c1.png" tvg-country="GN" group-title="Divertissement FR",Guinee TV1 [1080p]
@@ -756,9 +744,6 @@ https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="RTNBDivertissement.bi" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7f98942acb3c9c0a.png" tvg-country="BI" group-title="Divertissement FR",RTNB Divertissement
 https://tv2-stream.rtnb.bi/hls/master.m3u8
-#EXTINF:-1 tvg-id="SciFi.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f5b8c9d510d64217.png" tvg-country="FR" group-title="Divertissement FR",SciFi
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
-http://192.99.186.30/stream/250/index.m3u8
 #EXTINF:-1 tvg-id="TalTV.ne" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7827412178faec76.png" tvg-country="NE" group-title="Divertissement FR",Tal TV [1080p]
 https://mediaserver1.castpin.com/hls/taltv/index.m3u8
 #EXTINF:-1 tvg-id="TeleBoston.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/59ee6d52a45bfecd.png" tvg-country="US" group-title="Divertissement FR",Tele Boston [480p]

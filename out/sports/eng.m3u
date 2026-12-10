@@ -150,7 +150,7 @@ https://jmp2.uk/plu-5e66968a70f34c0007d050be.m3u8
 #EXTINF:-1 tvg-id="MMATV.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/aac5f6c829ccec96.png" tvg-country="US" group-title="Sports English",MMA TV [576p]
 http://31.148.48.15/M1_Global/index.m3u8
 #EXTINF:-1 tvg-id="MMATVcom.ru" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a5628e35a6513b84.png" tvg-country="RU" group-title="Sports English",MMA-TV.com [1080p]
-https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8
+https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 #EXTINF:-1 tvg-id="MonsterJam.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/466fb48adb24e647.png" tvg-country="US" group-title="Sports English",Monster Jam [1080p]
 https://wurlspacemob.global.transmit.live/hls/6791101f0b2848c81efe74d7/v1/answermedia_monsterjam_1/vizio_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="MpiraTV.mw" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/afb0a2a3f456ee41.png" tvg-country="MW" group-title="Sports English",Mpira TV [1080p]
@@ -331,8 +331,6 @@ https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
 https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
 #EXTINF:-1 tvg-id="USANetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/1949619fa3a22bb4.png" tvg-country="US" group-title="Sports English",USA Network [720p]
 http://200.32.231.178/USA_NETWORK/index.m3u8
-#EXTINF:-1 tvg-id="VoyoEvents.ro" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8a12fab8721ed70a.png" tvg-country="RO" group-title="Sports English",Voyo Events {Not 24/7}
-http://89.45.22.101:8011/play/a001/index.m3u8
 #EXTINF:-1 tvg-id="WSport.za" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/bc2e4e3718bdb838.png" tvg-country="ZA" group-title="Sports English",W-Sport
 http://88.212.7.14/live/wsport_atk/index.m3u8
 #EXTINF:-1 tvg-id="Willow.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c11979555a24a321.png" tvg-country="US" group-title="Sports English",Willow [720p]

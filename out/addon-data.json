@@ -252,18 +252,6 @@
 "user_agent": null
 },
 {
-"key": "CinePlusFrisson.fr@SD",
-"id": "CinePlusFrisson.fr",
-"name": "Cine+ Frisson [1080p]",
-"plain": "Cine+ Frisson",
-"group": "1 Films FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/716e8fb0274079a9.png",
-"logo_src": "https://i.imgur.com/MwFtbnR.jpeg",
-"url": "http://99.27.51.147:8080/CineFrisson/index.m3u8",
-"referrer": null,
-"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
-},
-{
 "key": "EmotionL.fr@SD",
 "id": "EmotionL.fr",
 "name": "Emotion L [1080p]",
@@ -1699,7 +1687,7 @@
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a5628e35a6513b84.png",
 "logo_src": "https://i.imgur.com/QhdxNsB.png",
-"url": "https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8",
+"url": "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -2736,18 +2724,6 @@
 "user_agent": null
 },
 {
-"key": "VoyoEvents.ro@SD",
-"id": "VoyoEvents.ro",
-"name": "Voyo Events {Not 24/7}",
-"plain": "Voyo Events",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8a12fab8721ed70a.png",
-"logo_src": "https://static.wikia.nocookie.net/logopedia/images/d/df/Voyo_2026.svg/revision/latest/scale-to-width-down/1000?cb=20261006171646",
-"url": "http://89.45.22.101:8011/play/a001/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "WSport.za@SD",
 "id": "WSport.za",
 "name": "W-Sport",
@@ -2947,7 +2923,7 @@
 "group": "5 Sports de combat",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a5628e35a6513b84.png",
 "logo_src": "https://i.imgur.com/QhdxNsB.png",
-"url": "https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8",
+"url": "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -3552,18 +3528,6 @@
 "user_agent": null
 },
 {
-"key": "Tipik.be@SD",
-"id": "Tipik.be",
-"name": "Tipik [1080p]",
-"plain": "Tipik",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a646020cd9dd0ab6.png",
-"logo_src": "https://i.imgur.com/LKLjnrp.png",
-"url": "http://41.205.93.154/TIPIK/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "TiVi5Monde.fr@SD",
 "id": "TiVi5Monde.fr",
 "name": "TiVi5 Monde {Geo-blocked}",
@@ -4116,18 +4080,6 @@
 "user_agent": null
 },
 {
-"key": "CanalPlus.fr@SD",
-"id": "CanalPlus.fr",
-"name": "Canal+ [1080p]",
-"plain": "Canal+",
-"group": "Divertissement FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d5a27bf85deecd08.png",
-"logo_src": "https://i.imgur.com/5HcyMnW.png",
-"url": "https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "Carac1.ch@SD",
 "id": "Carac1.ch",
 "name": "Carac 1 [1080p]",
@@ -4210,18 +4162,6 @@
 "url": "https://lbgo.bozztv.com/ssh101/ssh101/d3tvnet/playlist.m3u8",
 "referrer": null,
 "user_agent": null
-},
-{
-"key": "DiscoveryChannel.fr@SD",
-"id": "DiscoveryChannel.fr",
-"name": "Discovery Channel",
-"plain": "Discovery Channel",
-"group": "Divertissement FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/bace419ca482c30c.png",
-"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
-"url": "http://192.99.186.30/stream/68/index.m3u8",
-"referrer": null,
-"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
 },
 {
 "key": "EVITV.cd@SD",
@@ -4426,18 +4366,6 @@
 "url": "https://tv2-stream.rtnb.bi/hls/master.m3u8",
 "referrer": null,
 "user_agent": null
-},
-{
-"key": "SciFi.fr@HD",
-"id": "SciFi.fr",
-"name": "SciFi",
-"plain": "SciFi",
-"group": "Divertissement FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f5b8c9d510d64217.png",
-"logo_src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg",
-"url": "http://192.99.186.30/stream/250/index.m3u8",
-"referrer": null,
-"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
 },
 {
 "key": "TalTV.ne@SD",
