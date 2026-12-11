@@ -417,6 +417,8 @@ https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8
 https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/567f11d1a937b075.png" tvg-country="CA" group-title="Autres",Ici Radio-Canada Tele (CBWFT-DT) {Geo-blocked}
 https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6f77aef6717ff2ac.png" tvg-country="CA" group-title="Autres",Ici Radio-Canada Tele (CBXFT-DT) {Geo-blocked}
+https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/91d10331e1aa9c46.png" tvg-country="CA" group-title="Autres",Ici Radio-Canada Tele (CJBR-DT) {Geo-blocked}
 https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7678e71cc044b74e.png" tvg-country="CA" group-title="Autres",Ici Radio-Canada Tele (CKSH-DT) {Geo-blocked}
@@ -475,8 +477,6 @@ https://live-kto.akamaized.net/hls/live/2033284/KTO/master.m3u8
 #EXTINF:-1 tvg-id="LEquipe.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/b35ba4d019c8495e.png" tvg-country="FR" group-title="Sports",L'Equipe [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36
 https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
-#EXTINF:-1 tvg-id="LaUne.be" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/0846fddc8b4cd0ef.png" tvg-country="BE" group-title="Divertissement",La Une [1080p]
-http://41.205.93.154/LA-UNE/index.m3u8
 #EXTINF:-1 tvg-id="LauraDaveMediaTV.cm" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f4845263a7e65c9f.png" tvg-country="CM" group-title="Généraliste",Laura Dave Media TV [720p]
 https://streaming.lauradavemedia.com/ldm/index.m3u8
 #EXTINF:-1 tvg-id="LBFDRTV.cd" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c5232f309b332bf7.png" tvg-country="CD" group-title="Religion",LBFD RTV [1080p]
@@ -524,6 +524,8 @@ http://103.154.3.101:5001/live/1736.m3u8
 http://99.27.51.147:8080/M6/index.m3u8
 #EXTINF:-1 tvg-id="M6.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/16777d7a08577aae.png" tvg-country="FR" group-title="Divertissement",M6 (SD) [1080p]
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="M6International.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3b9a7e836481422f.png" tvg-country="FR" group-title="Divertissement",M6 International
+https://allinonereborn2.online/xc/index.php?id=356133
 #EXTINF:-1 tvg-id="M6Music.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/de521c8338efc5ec.png" tvg-country="FR" group-title="Musique",M6 Music [1080p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MadrasFMTV.gp" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c7f290c43e88c38a.png" tvg-country="GP" group-title="Musique",Madras FM TV [1080p]
@@ -548,6 +550,14 @@ https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
 #EXTINF:-1 tvg-id="Melody.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/07d8c604ac3be2d7.png" tvg-country="FR" group-title="Musique",Melody [720p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="Mezzo.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/626e4c82e0b8c69b.png" tvg-country="FR" group-title="Musique",Mezzo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
+http://92.180.26.103/stream/62/index.m3u8
+#EXTINF:-1 tvg-id="MezzoLive.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/0e69e346bc3132ea.png" tvg-country="FR" group-title="Musique",Mezzo Live
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
+http://45.84.187.172:3001/udp/239.10.10.76:5000
+#EXTINF:-1 tvg-id="MGGTV.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ef361b0b88247959.png" tvg-country="FR" group-title="Sports",MGG TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MikubaTV.cd" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7fea4af64bbf62e0.png" tvg-country="CD" group-title="Généraliste",Mikuba TV [480p] {Not 24/7}
 http://51.254.199.122:8080/MIKUBATV/index.m3u8
 #EXTINF:-1 tvg-id="MiracleTVPlus.ci" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/230f1624211c276f.png" tvg-country="CI" group-title="Religion",Miracle TV+ [720p]
@@ -733,8 +743,6 @@ https://2-fss-2.streamhoster.com/pl_120/amlst:206708-4202592/playlist.m3u8
 https://video1.getstreamhosting.com:1936/8336/8336/playlist.m3u8
 #EXTINF:-1 tvg-id="RTLZwee.lu" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5910c9a25a542575.png" tvg-country="LU" group-title="Généraliste",RTL Zwee [1080p]
 https://live-edge.rtl.lu/channel2/smil:channel2/playlist.m3u8
-#EXTINF:-1 tvg-id="RTLTVI.be" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ee52d50243dcc300.png" tvg-country="BE" group-title="Autres",RTL-TVI [1080p] {Not 24/7}
-https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8
 #EXTINF:-1 tvg-id="RTL9.lu" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/fa8eca1e3d610952.png" tvg-country="LU" group-title="Divertissement",RTL9 [720p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtl_9/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="RTNBDivertissement.bi" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7f98942acb3c9c0a.png" tvg-country="BI" group-title="Divertissement",RTNB Divertissement
@@ -763,6 +771,8 @@ https://savane24.tv:5443/LiveApp/streams/Y4fyif69Q0ll6MeH2190896734859843.m3u8
 https://hls.savoir.media/live/stream.m3u8
 #EXTINF:-1 tvg-id="ScienceVieTV.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8bb4566469c626c3.png" tvg-country="FR" group-title="Sciences",Science & Vie TV [720p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="SciFi.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f5b8c9d510d64217.png" tvg-country="FR" group-title="Divertissement",SciFi
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ScreamIN.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e6a296097d2e1899.png" tvg-country="FR" group-title="Films",ScreamIN [1080p]
 https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
 #EXTINF:-1 tvg-id="SenewebTV.sn" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e042e8b06d900d0a.png" tvg-country="SN" group-title="Généraliste",Seneweb TV {Geo-blocked}
@@ -787,6 +797,8 @@ https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/
 https://bild-und-ton.stream/sophiatv-fr/smil:sophia-tv-fr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SOSDocteurTV.tg" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/cb3f4ae2aedb6913.png" tvg-country="TG" group-title="Lifestyle",SOS Docteur TV [480p] {Not 24/7}
 https://wmoy82n4y2a7-hls-live.5centscdn.com/sostv/live.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="SouthParkEnFrancais.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f6b9b04181161f07.png" tvg-country="US" group-title="Animation",South Park En Francais
+https://jmp2.uk/plu-62bdb919d36cbd0007e6ab8a.m3u8
 #EXTINF:-1 tvg-id="SpeedlineTV.bj" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9bf1f92f27d30902.png" tvg-country="BJ" group-title="Généraliste",Speedline TV
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/dbe59037-07a0-4f1c-82a2-7de94b4b62d2/index.m3u8
 #EXTINF:-1 tvg-id="StingrayClassica.ca" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6b4f1f81b0ff68f0.png" tvg-country="CA" group-title="Musique",Stingray Classica [1080p]
@@ -938,7 +950,7 @@ https://jmp2.uk/plu-66f55c3955567d0008ef9b68.m3u8
 #EXTINF:-1 tvg-id="Turkmenistan.tm" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/aa28a785f591b156.png" tvg-country="TM" group-title="Généraliste",Turkmenistan [406p] {Not 24/7}
 https://alpha.tv.online.tm/hls/ch007.m3u8
 #EXTINF:-1 tvg-id="TVAlsace.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/892e5ef53c2b57d6.png" tvg-country="FR" group-title="Généraliste",TV Alsace [1080p]
-http://194.163.157.137:8080/hls/radioalsace.m3u8
+https://tvs.kasumay.international:8080/hls/radioalsace.m3u8
 #EXTINF:-1 tvg-id="TVBreizh.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4d8a3f9af7065e9f.png" tvg-country="FR" group-title="Autres",TV Breizh [720p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TVFamille.mq" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/1aafb8dd7b5fc23b.png" tvg-country="MQ" group-title="Famille",TV Famille [720p]
@@ -948,7 +960,7 @@ https://tvlocales-live.freecaster.com/tvlux/95d2f632-0780-4ac1-9895-9e50212dd3b6
 #EXTINF:-1 tvg-id="TVMonaco.mc" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/09a30412164e46b3.png" tvg-country="MC" group-title="Généraliste",TV Monaco [1080p]
 https://production-fast-mcrtv.content.okast.tv/channels/2116dc08-1959-465d-857f-3619daefb66b/b702b2b9-aebd-436c-be69-2118f56f3d86/master.m3u8
 #EXTINF:-1 tvg-id="TVMulhouse.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/aaec3a602d2d7b1a.png" tvg-country="FR" group-title="Généraliste",TV Mulhouse [1080p]
-http://194.163.157.137:8080/hls/radiomulhouse.m3u8
+https://tvs.kasumay.international:8080/hls/radiomulhouse.m3u8
 #EXTINF:-1 tvg-id="TV2.dz" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/cbfefd3236690c06.png" tvg-country="DZ" group-title="Généraliste",TV2 [1080p]
 http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1 tvg-id="TV3V.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/795d3bb9ab7c3fa3.png" tvg-country="FR" group-title="Généraliste",TV3V [720p]

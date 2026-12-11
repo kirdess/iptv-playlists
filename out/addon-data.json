@@ -780,6 +780,18 @@
 "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
 },
 {
+"key": "MGGTV.fr@SD",
+"id": "MGGTV.fr",
+"name": "MGG TV",
+"plain": "MGG TV",
+"group": "3 Sports FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ef361b0b88247959.png",
+"logo_src": "https://i.imgur.com/TFXXcIB.png",
+"url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "NauticalChannel.it@SD",
 "id": "NauticalChannel.it",
 "name": "Nautical Channel [720p]",
@@ -1772,18 +1784,6 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8322908020049314.png",
 "logo_src": "https://i.imgur.com/mPGtwAP.png",
 "url": "https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "NFLNetwork.us@SD",
-"id": "NFLNetwork.us",
-"name": "NFL Network [576p]",
-"plain": "NFL Network",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/2818190a92879b31.png",
-"logo_src": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
-"url": "https://tvsen6.aynaott.com/nfl/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -3108,6 +3108,18 @@
 "user_agent": null
 },
 {
+"key": "SouthParkEnFrancais.us@CA",
+"id": "SouthParkEnFrancais.us",
+"name": "South Park En Francais",
+"plain": "South Park En Francais",
+"group": "Animation FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f6b9b04181161f07.png",
+"logo_src": "https://images.pluto.tv/channels/62bdb919d36cbd0007e6ab8a/colorLogoPNG.png",
+"url": "https://jmp2.uk/plu-62bdb919d36cbd0007e6ab8a.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "Automotolachaine.fr@SD",
 "id": "Automotolachaine.fr",
 "name": "Automoto la chaine [720p]",
@@ -3300,6 +3312,18 @@
 "user_agent": null
 },
 {
+"key": "IciRadioCanadaTele.ca@CBXFTDT",
+"id": "IciRadioCanadaTele.ca",
+"name": "Ici Radio-Canada Tele (CBXFT-DT) {Geo-blocked}",
+"plain": "Ici Radio-Canada Tele",
+"group": "Autres FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6f77aef6717ff2ac.png",
+"logo_src": "https://i.imgur.com/xN4Valg.png",
+"url": "https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "IciRadioCanadaTele.ca@CJBRDT",
 "id": "IciRadioCanadaTele.ca",
 "name": "Ici Radio-Canada Tele (CJBR-DT) {Geo-blocked}",
@@ -3416,18 +3440,6 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/81713f7fca6cd17c.png",
 "logo_src": "https://i.imgur.com/BFfLV0y.png",
 "url": "https://edge12.vedge.infomaniak.com/livecast/ik:rtblive1_8/manifest.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "RTLTVI.be@SD",
-"id": "RTLTVI.be",
-"name": "RTL-TVI [1080p] {Not 24/7}",
-"plain": "RTL-TVI",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ee52d50243dcc300.png",
-"logo_src": "https://i.imgur.com/2CimAAN.png",
-"url": "https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -3800,6 +3812,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4da581e1d2f1068f.png",
 "logo_src": "https://images.pluto.tv/channels/67b4b2d976a934282e92d71c/colorLogoPNG.png",
 "url": "https://jmp2.uk/plu-67b4b2d976a934282e92d71c.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "SouthParkEnFrancais.us@CA",
+"id": "SouthParkEnFrancais.us",
+"name": "South Park En Francais",
+"plain": "South Park En Francais",
+"group": "Comédie FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f6b9b04181161f07.png",
+"logo_src": "https://images.pluto.tv/channels/62bdb919d36cbd0007e6ab8a/colorLogoPNG.png",
+"url": "https://jmp2.uk/plu-62bdb919d36cbd0007e6ab8a.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -4200,18 +4224,6 @@
 "user_agent": null
 },
 {
-"key": "LaUne.be@SD",
-"id": "LaUne.be",
-"name": "La Une [1080p]",
-"plain": "La Une",
-"group": "Divertissement FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/0846fddc8b4cd0ef.png",
-"logo_src": "https://i.imgur.com/jMwZp7z.png",
-"url": "http://41.205.93.154/LA-UNE/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "M6.fr@HD",
 "id": "M6.fr",
 "name": "M6 (HD) [1080p]",
@@ -4232,6 +4244,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/16777d7a08577aae.png",
 "logo_src": "https://i.imgur.com/7GVp3fW.png",
 "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "M6International.fr@SD",
+"id": "M6International.fr",
+"name": "M6 International",
+"plain": "M6 International",
+"group": "Divertissement FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3b9a7e836481422f.png",
+"logo_src": "https://i.imgur.com/67KIo8a.png",
+"url": "https://allinonereborn2.online/xc/index.php?id=356133",
 "referrer": null,
 "user_agent": null
 },
@@ -4364,6 +4388,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7f98942acb3c9c0a.png",
 "logo_src": "https://i.imgur.com/vNCVLuO.png",
 "url": "https://tv2-stream.rtnb.bi/hls/master.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "SciFi.fr@HD",
+"id": "SciFi.fr",
+"name": "SciFi",
+"plain": "SciFi",
+"group": "Divertissement FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f5b8c9d510d64217.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/d/d1/SciFi_2026.svg",
+"url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -5803,7 +5839,7 @@
 "group": "Généraliste FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/892e5ef53c2b57d6.png",
 "logo_src": "https://academie.kasumay.international/ico/radioalsace.png",
-"url": "http://194.163.157.137:8080/hls/radioalsace.m3u8",
+"url": "https://tvs.kasumay.international:8080/hls/radioalsace.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -5827,7 +5863,7 @@
 "group": "Généraliste FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/aaec3a602d2d7b1a.png",
 "logo_src": "https://academie.kasumay.international/ico/radiomulhouse.png",
-"url": "http://194.163.157.137:8080/hls/radiomulhouse.m3u8",
+"url": "https://tvs.kasumay.international:8080/hls/radiomulhouse.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -7306,6 +7342,30 @@
 "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8",
 "referrer": null,
 "user_agent": null
+},
+{
+"key": "Mezzo.fr@SD",
+"id": "Mezzo.fr",
+"name": "Mezzo",
+"plain": "Mezzo",
+"group": "Musique FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/626e4c82e0b8c69b.png",
+"logo_src": "https://i.imgur.com/auNdGeW.png",
+"url": "http://92.180.26.103/stream/62/index.m3u8",
+"referrer": null,
+"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+},
+{
+"key": "MezzoLive.fr@SD",
+"id": "MezzoLive.fr",
+"name": "Mezzo Live",
+"plain": "Mezzo Live",
+"group": "Musique FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/0e69e346bc3132ea.png",
+"logo_src": "https://i.imgur.com/H9ytKPN.png",
+"url": "http://45.84.187.172:3001/udp/239.10.10.76:5000",
+"referrer": null,
+"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
 },
 {
 "key": "NRJHits.fr@SD",
