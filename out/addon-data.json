@@ -264,6 +264,18 @@
 "user_agent": null
 },
 {
+"key": "FreeTVMoviesFeelGood.il@SD",
+"id": "FreeTVMoviesFeelGood.il",
+"name": "FreeTV Movies Feel Good",
+"plain": "FreeTV Movies Feel Good",
+"group": "1 Films FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/38126722fcd6fc98.png",
+"logo_src": "https://antifriz.tv/storage/images/channel_logos/a120d1faf7d9b1335944a248a25844bf.png",
+"url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "IBMSoulTV.gn@SD",
 "id": "IBMSoulTV.gn",
 "name": "IBM Soul TV [1080p]",
@@ -4248,18 +4260,6 @@
 "user_agent": null
 },
 {
-"key": "M6International.fr@SD",
-"id": "M6International.fr",
-"name": "M6 International",
-"plain": "M6 International",
-"group": "Divertissement FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3b9a7e836481422f.png",
-"logo_src": "https://i.imgur.com/67KIo8a.png",
-"url": "https://allinonereborn2.online/xc/index.php?id=356133",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "MTV.fr@SD",
 "id": "MTV.fr",
 "name": "MTV [720p]",
@@ -6038,12 +6038,12 @@
 {
 "key": "7Info.ci@SD",
 "id": "7Info.ci",
-"name": "7 Info",
+"name": "7 Info [1080p]",
 "plain": "7 Info",
 "group": "Infos FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8967e15ae62ef3ad.png",
 "logo_src": "https://i.imgur.com/jcl1nNR.png",
-"url": "https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8",
+"url": "https://stream.7info.net/live/7info/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -6720,6 +6720,18 @@
 "user_agent": null
 },
 {
+"key": "4KidsTV.dz@SD",
+"id": "4KidsTV.dz",
+"name": "4Kids TV [1080p]",
+"plain": "4Kids TV",
+"group": "Jeunesse FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/eb3070b269b29245.png",
+"logo_src": "https://i.imgur.com/507piHp.png",
+"url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/algerian_4kids/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "AmouYazidTV.dz@SD",
 "id": "AmouYazidTV.dz",
 "name": "Amou Yazid TV [576p]",
@@ -7003,9 +7015,9 @@
 "group": "Lifestyle FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/027ed439ea5c4324.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/960px-Fashion_TV_logo.svg.png",
-"url": "http://163.61.226.31:9981/stream/channelid/943090988?profile=pass",
+"url": "https://fta.ektv.in/live/144/144_0.m3u8",
 "referrer": null,
-"user_agent": null
+"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
 },
 {
 "key": "FashionTVParisLOriginal.fr@SD",
@@ -7310,12 +7322,12 @@
 {
 "key": "MCMTop.fr@SD",
 "id": "MCMTop.fr",
-"name": "MCM Top",
+"name": "MCM Top [576p]",
 "plain": "MCM Top",
 "group": "Musique FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8ad88bc8015cf908.png",
 "logo_src": "https://i.imgur.com/EVtWQLd.png",
-"url": "http://185.228.163.146:8000/play/a00g/index.m3u8",
+"url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -8266,6 +8278,18 @@
 "url": "https://channels.trace.plus/Traceprod/GOSPEL_FR_hd/index.m3u8",
 "referrer": "https://trace.plus",
 "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+},
+{
+"key": "TVAlBayane.ci@SD",
+"id": "TVAlBayane.ci",
+"name": "TV Al Bayane [1080p]",
+"plain": "TV Al Bayane",
+"group": "Religion FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/75846374002e678d.png",
+"logo_src": "https://i.imgur.com/Xs9oEG8.png",
+"url": "https://api.albayane.ci/streams/tv/playlist.m3u8",
+"referrer": null,
+"user_agent": null
 },
 {
 "key": "TVFamille.mq@SD",
