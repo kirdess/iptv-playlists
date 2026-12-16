@@ -116,6 +116,8 @@ https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
 #EXTINF:-1 tvg-id="beINSports1.qa" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/b57d5c4d26ad5d63.png" tvg-country="QA" group-title="3 Sports FR",beIN Sports 1 (France) [1080p]
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSports2.qa" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/82c18ae3a8a19cce.png" tvg-country="QA" group-title="3 Sports FR",beIN Sports 2 (France)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
 #EXTINF:-1 tvg-id="CRTVSportsandEntertainment.cm" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/227c9d6c1b016d8c.png" tvg-country="CM" group-title="3 Sports FR",CRTV Sports and Entertainment (SD) [360p]
 #EXTVLCOPT:http-referrer=https://crtv.cm/live/crtv-sport
 https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8
@@ -152,6 +154,8 @@ https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_
 https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8
 #EXTINF:-1 tvg-id="beINSportsEnglish1.qa" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/74d6e09e23a8e79a.png" tvg-country="QA" group-title="4 Sports EN",beIN Sports English 1 [1080p]
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+#EXTINF:-1 tvg-id="beINSportsEnglish2.qa" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4cae722adfc6c9ed.png" tvg-country="QA" group-title="4 Sports EN",beIN Sports English 2
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d27a6b9efad96712.png" tvg-country="US" group-title="4 Sports EN",beIN SPORTS XTRA [1080p]
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BEKSports.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e2e28a1dd41822ca.png" tvg-country="US" group-title="4 Sports EN",BEK Sports (West) [720p]
@@ -300,8 +304,8 @@ http://23.237.104.106:8080/USA_NBA/index.m3u8
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
 #EXTINF:-1 tvg-id="NFLChannel.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8322908020049314.png" tvg-country="US" group-title="4 Sports EN",NFL Channel [720p]
 https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
-#EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/187f3c546af53303.png" tvg-country="RO" group-title="4 Sports EN",NHL AntenaPlay [576i] {Not 24/7}
-https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8
+#EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/187f3c546af53303.png" tvg-country="RO" group-title="4 Sports EN",NHL AntenaPlay [576p] {Not 24/7}
+https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
 #EXTINF:-1 tvg-id="NHLNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a8f38a8fb4c41fe6.png" tvg-country="US" group-title="4 Sports EN",NHL Network [1080p]
 https://nhl-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NHRATV.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/38c32f5e310ee7d7.png" tvg-country="US" group-title="4 Sports EN",NHRA TV [1080p]
@@ -360,6 +364,8 @@ https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playl
 https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
 #EXTINF:-1 tvg-id="RealMadridTVEnglish.es" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/158268c1f0abe3ea.png" tvg-country="ES" group-title="4 Sports EN",Real Madrid TV English
 http://88.212.15.50/live/real_madrid_tv/index.m3u8
+#EXTINF:-1 tvg-id="RealMadridTVEnglish.es" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/158268c1f0abe3ea.png" tvg-country="ES" group-title="4 Sports EN",Real Madrid TV English (HD) [1080p]
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/be0bc3b177f3df33.png" tvg-country="AT" group-title="4 Sports EN",Red Bull TV (AU) [1080p]
 https://db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-680-WORBAUENFAST-WHALETVPLUS/680/whaletvplus/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="RedBullTV.at" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/be0bc3b177f3df33.png" tvg-country="AT" group-title="4 Sports EN",Red Bull TV (SD) [1080p]
@@ -577,6 +583,8 @@ https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
 http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MyTVChannel.cm" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9224de251b3bbffc.png" tvg-country="CM" group-title="Autres FR",My TV Channel [720p] {Not 24/7}
 http://connectiktv.ddns.net:5000/mytvchannel/@mytvchannel/playlist.m3u8
+#EXTINF:-1 tvg-id="PlanetePlusCanada.ca" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/fd117b4248cec308.png" tvg-country="CA" group-title="Autres FR",Planete+ Canada
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110
 #EXTINF:-1 tvg-id="RMCDecouverte.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8a16f0c3c6e89f59.png" tvg-country="FR" group-title="Autres FR",RMC Decouverte [1080p]
 https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
 #EXTINF:-1 tvg-id="RMCStory.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/438dc7f48dc86cbd.png" tvg-country="FR" group-title="Autres FR",RMC Story [1080p]
@@ -718,6 +726,8 @@ http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8
 http://99.27.51.147:8080/M6/index.m3u8
 #EXTINF:-1 tvg-id="M6.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/16777d7a08577aae.png" tvg-country="FR" group-title="Divertissement FR",M6 (SD) [1080p]
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-id="M6International.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3b9a7e836481422f.png" tvg-country="FR" group-title="Divertissement FR",M6 International
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778
 #EXTINF:-1 tvg-id="MTV.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/72e24bb45a2f9a0c.png" tvg-country="FR" group-title="Divertissement FR",MTV [720p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MTVCLASSICS.de" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9de879a10924f40a.png" tvg-country="DE" group-title="Divertissement FR",MTV CLASSICS

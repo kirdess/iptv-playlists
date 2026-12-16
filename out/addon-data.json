@@ -696,6 +696,18 @@
 "user_agent": null
 },
 {
+"key": "beINSports2.qa@France",
+"id": "beINSports2.qa",
+"name": "beIN Sports 2 (France)",
+"plain": "beIN Sports 2",
+"group": "3 Sports FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/82c18ae3a8a19cce.png",
+"logo_src": "https://i.imgur.com/vUJZSvs.png",
+"url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "CRTVSportsandEntertainment.cm@SD",
 "id": "CRTVSportsandEntertainment.cm",
 "name": "CRTV Sports and Entertainment (SD) [360p]",
@@ -896,6 +908,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/74d6e09e23a8e79a.png",
 "logo_src": "https://i.imgur.com/uqVwDrB.png",
 "url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "beINSportsEnglish2.qa@SD",
+"id": "beINSportsEnglish2.qa",
+"name": "beIN Sports English 2",
+"plain": "beIN Sports English 2",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4cae722adfc6c9ed.png",
+"logo_src": "https://i.imgur.com/dWNbCyx.png",
+"url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540",
 "referrer": null,
 "user_agent": null
 },
@@ -1766,12 +1790,12 @@
 {
 "key": "NHLAntenaPlay.ro@SD",
 "id": "NHLAntenaPlay.ro",
-"name": "NHL AntenaPlay [576i] {Not 24/7}",
+"name": "NHL AntenaPlay [576p] {Not 24/7}",
 "plain": "NHL AntenaPlay",
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/187f3c546af53303.png",
 "logo_src": "https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png",
-"url": "https://stream1.antenaplay.ro/promo/nhl-12-1312/chunklist.m3u8",
+"url": "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -2120,6 +2144,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/158268c1f0abe3ea.png",
 "logo_src": "https://i.imgur.com/5pMo7dL.png",
 "url": "http://88.212.15.50/live/real_madrid_tv/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "RealMadridTVEnglish.es@HD",
+"id": "RealMadridTVEnglish.es",
+"name": "Real Madrid TV English (HD) [1080p]",
+"plain": "Real Madrid TV English",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/158268c1f0abe3ea.png",
+"logo_src": "https://i.imgur.com/5pMo7dL.png",
+"url": "https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -3372,6 +3408,18 @@
 "user_agent": null
 },
 {
+"key": "PlanetePlusCanada.ca@SD",
+"id": "PlanetePlusCanada.ca",
+"name": "Planete+ Canada",
+"plain": "Planete+ Canada",
+"group": "Autres FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/fd117b4248cec308.png",
+"logo_src": "https://i.imgur.com/xmwKS1g.png",
+"url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "RMCDecouverte.fr@SD",
 "id": "RMCDecouverte.fr",
 "name": "RMC Decouverte [1080p]",
@@ -4208,6 +4256,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/16777d7a08577aae.png",
 "logo_src": "https://i.imgur.com/7GVp3fW.png",
 "url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "M6International.fr@SD",
+"id": "M6International.fr",
+"name": "M6 International",
+"plain": "M6 International",
+"group": "Divertissement FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3b9a7e836481422f.png",
+"logo_src": "https://i.imgur.com/67KIo8a.png",
+"url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778",
 "referrer": null,
 "user_agent": null
 },
