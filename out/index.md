@@ -30,7 +30,7 @@
 | `fra/travel.m3u` | 1 | 1 |
 | `fra/undefined.m3u` | 53 | 28 |
 | `sports/fra.m3u` | 14 | 11 |
-| `sports/eng.m3u` | 164 | 80 |
-| `sports/combat.m3u` | 17 | 5 |
+| `sports/eng.m3u` | 165 | 85 |
+| `sports/combat.m3u` | 17 | 6 |
 | `custom/ma-selection.m3u` | 6 | 5 |
-| `tout.m3u` | 704 | 349 |
+| `tout.m3u` | 705 | 355 |
