@@ -14,7 +14,7 @@ https://stream.sen-gt.com/A2itv/myStream/playlist.m3u8
 #EXTINF:-1 tvg-id="ACTV.be" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/448cd196e9781e68.png" tvg-country="BE" group-title="Généraliste",ACTV [504p]
 https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/4db788c7/index.m3u8
 #EXTINF:-1 tvg-id="AfroturkTV.tr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5d29505f100c2132.png" tvg-country="TR" group-title="Généraliste",Afroturk TV [1080p]
-https://edge.socialsmart.tv/naturaltv/bant1/playlist.m3u8
+https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="AlpedHuezTV.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4ccda95bed0cfe87.png" tvg-country="FR" group-title="Généraliste",Alpe d'Huez TV [720p] {Not 24/7}
 https://edge13.vedge.infomaniak.com/livecast/ik:adhtv/manifest.m3u8
 #EXTINF:-1 tvg-id="AntenneA.cd" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/86d27a0e0a2057c3.png" tvg-country="CD" group-title="Généraliste",Antenne A
