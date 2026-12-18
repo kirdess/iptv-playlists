@@ -101,7 +101,7 @@ https://bel-live-hls.akamaized.net/hls/live/2038650/BEL-Live-HLS/master.m3u8
 #EXTINF:-1 tvg-id="BenieTV.ci" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ce52a23a8faa2e73.png" tvg-country="CI" group-title="Religion",Benie TV [720p]
 https://tv.voozmedia.fun/benietv/index.m3u8
 #EXTINF:-1 tvg-id="BeninTVJunior.bj" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/864d20201fd29482.png" tvg-country="BJ" group-title="Jeunesse",Benin TV Junior [720p]
-https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
+https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
 #EXTINF:-1 tvg-id="BeninWebTV.bj" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d834369672362146.png" tvg-country="BJ" group-title="Infos",Benin Web TV [720p]
 https://stream.beninwebtv.bj/2/live/stream.m3u8
 #EXTINF:-1 tvg-id="BFMAlsace.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/2587b881207835c9.png" tvg-country="FR" group-title="Généraliste",BFM Alsace [1080p]
@@ -822,6 +822,8 @@ https://live3.acangroup.org:1929/publiclive/sunulabel/playlist.m3u8
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8
 #EXTINF:-1 tvg-id="TalTV.ne" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7827412178faec76.png" tvg-country="NE" group-title="Divertissement",Tal TV [1080p]
 https://mediaserver1.castpin.com/hls/taltv/index.m3u8
+#EXTINF:-1 tvg-id="TCMCinema.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/b7d461e9abfa8ceb.png" tvg-country="FR" group-title="Films",TCM Cinema [720p]
+http://edge01.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
 #EXTINF:-1 tvg-id="TebeoTV.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/df3e5b94d9a020bd.png" tvg-country="FR" group-title="Généraliste",Tebeo TV [576i]
 https://tebeo.streamakaci.tv/tebeo/tebeo-multi/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleBoston.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/59ee6d52a45bfecd.png" tvg-country="US" group-title="Divertissement",Tele Boston [480p]
