@@ -1224,30 +1224,6 @@
 "user_agent": null
 },
 {
-"key": "Eurosport.fr@Asia",
-"id": "Eurosport.fr",
-"name": "Eurosport",
-"plain": "Eurosport",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6879f41192b73002.png",
-"logo_src": "https://i.imgur.com/s4jDnJh.png",
-"url": "http://103.253.74.210:7070/stream/122/index.m3u8",
-"referrer": null,
-"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-},
-{
-"key": "Eurosport.no@SD",
-"id": "Eurosport.no",
-"name": "Eurosport",
-"plain": "Eurosport",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6988126d092bb6b7.png",
-"logo_src": "https://i.imgur.com/zrvkTRL.png",
-"url": "https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=330188485",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "Eurosport1.fr@UK",
 "id": "Eurosport1.fr",
 "name": "Eurosport 1 (UK) [720p]",
@@ -1402,18 +1378,6 @@
 "url": "https://webtvstream.bhtelecom.ba/fightbox.m3u8",
 "referrer": null,
 "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
-},
-{
-"key": "FITE247.us@SD",
-"id": "FITE247.us",
-"name": "FITE 24/7 [1080p]",
-"plain": "FITE 24/7",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/1663368b602037b6.png",
-"logo_src": "https://i.imgur.com/ESV6qgH.png",
-"url": "https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8",
-"referrer": null,
-"user_agent": null
 },
 {
 "key": "FloHockey.us@HD",
@@ -2352,18 +2316,6 @@
 "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36"
 },
 {
-"key": "SkySportsFootball.uk@SD",
-"id": "SkySportsFootball.uk",
-"name": "Sky Sports Football",
-"plain": "Sky Sports Football",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/40c136f89a020dcb.png",
-"logo_src": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png",
-"url": "https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "SkySportsNews.uk@SD",
 "id": "SkySportsNews.uk",
 "name": "Sky Sports News [576p]",
@@ -2374,18 +2326,6 @@
 "url": "https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8",
 "referrer": "https://stmify.com/",
 "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-},
-{
-"key": "SkySportsNews.ie@SD",
-"id": "SkySportsNews.ie",
-"name": "Sky Sports News [720p]",
-"plain": "Sky Sports News",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f5ec7666d08e7b4c.png",
-"logo_src": "https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1314.png",
-"url": "http://92.118.39.47:8081/skyarena/index.m3u8",
-"referrer": null,
-"user_agent": null
 },
 {
 "key": "SkySportsNFL.uk@SD",
@@ -2600,6 +2540,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/88633f5b82ea2290.png",
 "logo_src": "https://i.imgur.com/tsljAnY.png",
 "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "TheCowboyChannelCanada.ca@SD",
+"id": "TheCowboyChannelCanada.ca",
+"name": "The Cowboy Channel Canada [1080p]",
+"plain": "The Cowboy Channel Canada",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/452f0c3a488e189c.png",
+"logo_src": "https://i.imgur.com/xwntWOP.png",
+"url": "https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -3204,18 +3156,6 @@
 "user_agent": null
 },
 {
-"key": "Caillou.fr@SD",
-"id": "Caillou.fr",
-"name": "Caillou",
-"plain": "Caillou",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f6b1108480e6c734.png",
-"logo_src": "https://i.imgur.com/RgKaoe4.png",
-"url": "https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "Canal9.ch@SD",
 "id": "Canal9.ch",
 "name": "Canal 9 [1080p]",
@@ -3248,162 +3188,6 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5acea67c94338c5a.png",
 "logo_src": "https://i.imgur.com/NgBrDMe.png",
 "url": "https://event.vedge.infomaniak.com/livecast/ik:generation-tv/manifest.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "IciRadioCanadaTele.ca@CBAFTDT",
-"id": "IciRadioCanadaTele.ca",
-"name": "Ici Radio-Canada Tele (CBAFT-DT) {Geo-blocked}",
-"plain": "Ici Radio-Canada Tele",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/cace74e3b14dc21a.png",
-"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/ICI_Acadie_logo_2018.svg/960px-ICI_Acadie_logo_2018.svg.png",
-"url": "https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "IciRadioCanadaTele.ca@CBFTDT",
-"id": "IciRadioCanadaTele.ca",
-"name": "Ici Radio-Canada Tele (CBFT-DT) [1080p] {Geo-blocked}",
-"plain": "Ici Radio-Canada Tele",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/eb0c761a79defff1.png",
-"logo_src": "https://i.imgur.com/pFCJGj4.png",
-"url": "https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "IciRadioCanadaTele.ca@CBKFTDT",
-"id": "IciRadioCanadaTele.ca",
-"name": "Ici Radio-Canada Tele (CBKFT-DT) {Geo-blocked}",
-"plain": "Ici Radio-Canada Tele",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/302daf7bf5b0f3e3.png",
-"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ICI_Saskatchewan_logo_2018.svg/960px-ICI_Saskatchewan_logo_2018.svg.png",
-"url": "https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "IciRadioCanadaTele.ca@CBLFTDT",
-"id": "IciRadioCanadaTele.ca",
-"name": "Ici Radio-Canada Tele (CBLFT-DT) {Geo-blocked}",
-"plain": "Ici Radio-Canada Tele",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/387ffc55133d4ac5.png",
-"logo_src": "https://i.imgur.com/1f798e8.png",
-"url": "https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "IciRadioCanadaTele.ca@CBOFTDT",
-"id": "IciRadioCanadaTele.ca",
-"name": "Ici Radio-Canada Tele (CBOFT-DT) {Geo-blocked}",
-"plain": "Ici Radio-Canada Tele",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/32ca56f1250e2955.png",
-"logo_src": "https://i.imgur.com/373Y8Py.png",
-"url": "https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "IciRadioCanadaTele.ca@CBUFTDT",
-"id": "IciRadioCanadaTele.ca",
-"name": "Ici Radio-Canada Tele (CBUFT-DT) {Geo-blocked}",
-"plain": "Ici Radio-Canada Tele",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7678e71cc044b74e.png",
-"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png",
-"url": "https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "IciRadioCanadaTele.ca@CBVTDT",
-"id": "IciRadioCanadaTele.ca",
-"name": "Ici Radio-Canada Tele (CBVT-DT) {Geo-blocked}",
-"plain": "Ici Radio-Canada Tele",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7678e71cc044b74e.png",
-"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png",
-"url": "https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "IciRadioCanadaTele.ca@CBWFTDT",
-"id": "IciRadioCanadaTele.ca",
-"name": "Ici Radio-Canada Tele (CBWFT-DT) {Geo-blocked}",
-"plain": "Ici Radio-Canada Tele",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/567f11d1a937b075.png",
-"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/ICI_Manitoba_logo_2018.svg/960px-ICI_Manitoba_logo_2018.svg.png",
-"url": "https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "IciRadioCanadaTele.ca@CBXFTDT",
-"id": "IciRadioCanadaTele.ca",
-"name": "Ici Radio-Canada Tele (CBXFT-DT) {Geo-blocked}",
-"plain": "Ici Radio-Canada Tele",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6f77aef6717ff2ac.png",
-"logo_src": "https://i.imgur.com/xN4Valg.png",
-"url": "https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "IciRadioCanadaTele.ca@CJBRDT",
-"id": "IciRadioCanadaTele.ca",
-"name": "Ici Radio-Canada Tele (CJBR-DT) {Geo-blocked}",
-"plain": "Ici Radio-Canada Tele",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/91d10331e1aa9c46.png",
-"logo_src": "https://i.imgur.com/1B3d8Jc.png",
-"url": "https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "IciRadioCanadaTele.ca@CKSHDT",
-"id": "IciRadioCanadaTele.ca",
-"name": "Ici Radio-Canada Tele (CKSH-DT) {Geo-blocked}",
-"plain": "Ici Radio-Canada Tele",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7678e71cc044b74e.png",
-"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png",
-"url": "https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "IciRadioCanadaTele.ca@CKTMDT",
-"id": "IciRadioCanadaTele.ca",
-"name": "Ici Radio-Canada Tele (CKTM-DT) {Geo-blocked}",
-"plain": "Ici Radio-Canada Tele",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7678e71cc044b74e.png",
-"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png",
-"url": "https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "IciRadioCanadaTele.ca@CKTVDT",
-"id": "IciRadioCanadaTele.ca",
-"name": "Ici Radio-Canada Tele (CKTV-DT) {Geo-blocked}",
-"plain": "Ici Radio-Canada Tele",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7678e71cc044b74e.png",
-"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png",
-"url": "https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -3444,14 +3228,14 @@
 "user_agent": null
 },
 {
-"key": "PlanetePlusCanada.ca@SD",
-"id": "PlanetePlusCanada.ca",
-"name": "Planete+ Canada",
-"plain": "Planete+ Canada",
+"key": "RFMTV.fr@SD",
+"id": "RFMTV.fr",
+"name": "RFM TV [504p]",
+"plain": "RFM TV",
 "group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/fd117b4248cec308.png",
-"logo_src": "https://i.imgur.com/xmwKS1g.png",
-"url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ee644bc090a311b3.png",
+"logo_src": "https://i.imgur.com/FVDTJxW.png",
+"url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -3500,18 +3284,6 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d3a8596f7aefc2b5.png",
 "logo_src": "https://i.imgur.com/OP5lHv9.png",
 "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rts_un/live.livx/playlist.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "Savoirmedia.ca@CFTUDT",
-"id": "Savoirmedia.ca",
-"name": "Savoir media (CFTU-DT) [360p]",
-"plain": "Savoir media",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8bc22467072430fb.png",
-"logo_src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Savoir_m%C3%A9dia_logo_3.png",
-"url": "https://hls.savoir.media/live/stream.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -3636,30 +3408,6 @@
 "user_agent": null
 },
 {
-"key": "TV5QuebecCanada.ca@SD",
-"id": "TV5QuebecCanada.ca",
-"name": "TV5 Quebec Canada [1080p]",
-"plain": "TV5 Quebec Canada",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/18c724d45e568b14.png",
-"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TV5_%28logo%29.svg/960px-TV5_%28logo%29.svg.png",
-"url": "http://23.133.220.149/TV5/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "TV5Unis.ca@HD",
-"id": "TV5Unis.ca",
-"name": "TV5 Unis",
-"plain": "TV5 Unis",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/29fcbd2bada0ea66.png",
-"logo_src": "https://static.wikia.nocookie.net/logopedia/images/3/3a/TV5_Unis.svg",
-"url": "http://23.133.220.149/Unis_TV/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "TV5MondeAfrica.fr@SD",
 "id": "TV5MondeAfrica.fr",
 "name": "TV5Monde Africa [720p]",
@@ -3704,18 +3452,6 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/889d6d48af6ce82b.png",
 "logo_src": "https://i.imgur.com/stzE1Ij.png",
 "url": "https://streamtv.cdn.dvmr.fr/TV78/ngrp:tv78.stream_all/master.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "TVA.ca@CFTMDT",
-"id": "TVA.ca",
-"name": "TVA (CFTM-DT) {Geo-blocked}",
-"plain": "TVA",
-"group": "Autres FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ef82f1d27573bb5f.png",
-"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/TVA_logo_2020.svg/960px-TVA_logo_2020.svg.png",
-"url": "https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -3800,18 +3536,6 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/aa29410e40b56c49.png",
 "logo_src": "https://i.imgur.com/7y7ancc.png",
 "url": "https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "ComediePlus.fr@SD",
-"id": "ComediePlus.fr",
-"name": "Comedie+ [1080p]",
-"plain": "Comedie+",
-"group": "Comédie FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6c79125f659b794d.png",
-"logo_src": "https://i.imgur.com/ArgX0Af.png",
-"url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F1928514641c723cfdf588b",
 "referrer": null,
 "user_agent": null
 },
@@ -4064,6 +3788,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3a087a745933f93a.png",
 "logo_src": "https://i.imgur.com/qvcf6QC.png",
 "url": "https://zkpywrbgdbeg-hls-live.mariatvcdn.it/teleradiopace2/254c9b5c52a73a94ef0f6169cbd05dc2.sdp/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "TV5QuebecCanada.ca@SD",
+"id": "TV5QuebecCanada.ca",
+"name": "TV5 Quebec Canada [1080p]",
+"plain": "TV5 Quebec Canada",
+"group": "Culture FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/18c724d45e568b14.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TV5_%28logo%29.svg/960px-TV5_%28logo%29.svg.png",
+"url": "http://23.133.220.149/TV5/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -4644,6 +4380,18 @@
 "user_agent": null
 },
 {
+"key": "PlanetePlusCanada.ca@SD",
+"id": "PlanetePlusCanada.ca",
+"name": "Planete+ Canada",
+"plain": "Planete+ Canada",
+"group": "Documentaires FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/fd117b4248cec308.png",
+"logo_src": "https://i.imgur.com/xmwKS1g.png",
+"url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "PlutoTVAnimaux.de@FR",
 "id": "PlutoTVAnimaux.de",
 "name": "Pluto TV Animaux",
@@ -5217,6 +4965,162 @@
 "logo_src": "https://i.imgur.com/5cFLWKO.png",
 "url": "https://g2qd3exjy7an-hls-live.5centscdn.com/gtvghana/ghanaweb.stream/playlist.m3u8",
 "referrer": "https://liveghanatv.com/",
+"user_agent": null
+},
+{
+"key": "IciRadioCanadaTele.ca@CBAFTDT",
+"id": "IciRadioCanadaTele.ca",
+"name": "Ici Radio-Canada Tele (CBAFT-DT) {Geo-blocked}",
+"plain": "Ici Radio-Canada Tele",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/cace74e3b14dc21a.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/ICI_Acadie_logo_2018.svg/960px-ICI_Acadie_logo_2018.svg.png",
+"url": "https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "IciRadioCanadaTele.ca@CBFTDT",
+"id": "IciRadioCanadaTele.ca",
+"name": "Ici Radio-Canada Tele (CBFT-DT) [1080p] {Geo-blocked}",
+"plain": "Ici Radio-Canada Tele",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/eb0c761a79defff1.png",
+"logo_src": "https://i.imgur.com/pFCJGj4.png",
+"url": "https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "IciRadioCanadaTele.ca@CBKFTDT",
+"id": "IciRadioCanadaTele.ca",
+"name": "Ici Radio-Canada Tele (CBKFT-DT) {Geo-blocked}",
+"plain": "Ici Radio-Canada Tele",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/302daf7bf5b0f3e3.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ICI_Saskatchewan_logo_2018.svg/960px-ICI_Saskatchewan_logo_2018.svg.png",
+"url": "https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "IciRadioCanadaTele.ca@CBLFTDT",
+"id": "IciRadioCanadaTele.ca",
+"name": "Ici Radio-Canada Tele (CBLFT-DT) {Geo-blocked}",
+"plain": "Ici Radio-Canada Tele",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/387ffc55133d4ac5.png",
+"logo_src": "https://i.imgur.com/1f798e8.png",
+"url": "https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "IciRadioCanadaTele.ca@CBOFTDT",
+"id": "IciRadioCanadaTele.ca",
+"name": "Ici Radio-Canada Tele (CBOFT-DT) {Geo-blocked}",
+"plain": "Ici Radio-Canada Tele",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/32ca56f1250e2955.png",
+"logo_src": "https://i.imgur.com/373Y8Py.png",
+"url": "https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "IciRadioCanadaTele.ca@CBUFTDT",
+"id": "IciRadioCanadaTele.ca",
+"name": "Ici Radio-Canada Tele (CBUFT-DT) {Geo-blocked}",
+"plain": "Ici Radio-Canada Tele",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7678e71cc044b74e.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png",
+"url": "https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "IciRadioCanadaTele.ca@CBVTDT",
+"id": "IciRadioCanadaTele.ca",
+"name": "Ici Radio-Canada Tele (CBVT-DT) {Geo-blocked}",
+"plain": "Ici Radio-Canada Tele",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7678e71cc044b74e.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png",
+"url": "https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "IciRadioCanadaTele.ca@CBWFTDT",
+"id": "IciRadioCanadaTele.ca",
+"name": "Ici Radio-Canada Tele (CBWFT-DT) {Geo-blocked}",
+"plain": "Ici Radio-Canada Tele",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/567f11d1a937b075.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/ICI_Manitoba_logo_2018.svg/960px-ICI_Manitoba_logo_2018.svg.png",
+"url": "https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "IciRadioCanadaTele.ca@CBXFTDT",
+"id": "IciRadioCanadaTele.ca",
+"name": "Ici Radio-Canada Tele (CBXFT-DT) {Geo-blocked}",
+"plain": "Ici Radio-Canada Tele",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6f77aef6717ff2ac.png",
+"logo_src": "https://i.imgur.com/xN4Valg.png",
+"url": "https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "IciRadioCanadaTele.ca@CJBRDT",
+"id": "IciRadioCanadaTele.ca",
+"name": "Ici Radio-Canada Tele (CJBR-DT) {Geo-blocked}",
+"plain": "Ici Radio-Canada Tele",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/91d10331e1aa9c46.png",
+"logo_src": "https://i.imgur.com/1B3d8Jc.png",
+"url": "https://rcavlive.akamaized.net/hls/live/704024/cancjbr/master.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "IciRadioCanadaTele.ca@CKSHDT",
+"id": "IciRadioCanadaTele.ca",
+"name": "Ici Radio-Canada Tele (CKSH-DT) {Geo-blocked}",
+"plain": "Ici Radio-Canada Tele",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7678e71cc044b74e.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png",
+"url": "https://rcavlive.akamaized.net/hls/live/704016/cancksh/master.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "IciRadioCanadaTele.ca@CKTMDT",
+"id": "IciRadioCanadaTele.ca",
+"name": "Ici Radio-Canada Tele (CKTM-DT) {Geo-blocked}",
+"plain": "Ici Radio-Canada Tele",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7678e71cc044b74e.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png",
+"url": "https://rcavlive.akamaized.net/hls/live/704021/cancktm/master.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "IciRadioCanadaTele.ca@CKTVDT",
+"id": "IciRadioCanadaTele.ca",
+"name": "Ici Radio-Canada Tele (CKTV-DT) {Geo-blocked}",
+"plain": "Ici Radio-Canada Tele",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7678e71cc044b74e.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/SRC-TV.svg/960px-SRC-TV.svg.png",
+"url": "https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8",
+"referrer": null,
 "user_agent": null
 },
 {
@@ -5928,6 +5832,30 @@
 "user_agent": null
 },
 {
+"key": "TV5QuebecCanada.ca@SD",
+"id": "TV5QuebecCanada.ca",
+"name": "TV5 Quebec Canada [1080p]",
+"plain": "TV5 Quebec Canada",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/18c724d45e568b14.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/TV5_%28logo%29.svg/960px-TV5_%28logo%29.svg.png",
+"url": "http://23.133.220.149/TV5/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "TV5Unis.ca@HD",
+"id": "TV5Unis.ca",
+"name": "TV5 Unis",
+"plain": "TV5 Unis",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/29fcbd2bada0ea66.png",
+"logo_src": "https://static.wikia.nocookie.net/logopedia/images/3/3a/TV5_Unis.svg",
+"url": "http://23.133.220.149/Unis_TV/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "TV5MondeEurope.fr@SD",
 "id": "TV5MondeEurope.fr",
 "name": "TV5Monde Europe [1080p]",
@@ -5972,6 +5900,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/56d465f59d0c1bdb.png",
 "logo_src": "https://i.imgur.com/kSdGi43.png",
 "url": "https://tv7.live-kd.com/live/tv7/livestream/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "TVA.ca@CFTMDT",
+"id": "TVA.ca",
+"name": "TVA (CFTM-DT) {Geo-blocked}",
+"plain": "TVA",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ef82f1d27573bb5f.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/TVA_logo_2020.svg/960px-TVA_logo_2020.svg.png",
+"url": "https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -6828,6 +6768,18 @@
 "user_agent": null
 },
 {
+"key": "Caillou.fr@SD",
+"id": "Caillou.fr",
+"name": "Caillou",
+"plain": "Caillou",
+"group": "Jeunesse FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f6b1108480e6c734.png",
+"logo_src": "https://i.imgur.com/RgKaoe4.png",
+"url": "https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "CanalJ.fr@SD",
 "id": "CanalJ.fr",
 "name": "Canal J [1080p]",
@@ -6860,18 +6812,6 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4f2141990f69df99.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
 "url": "http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "DisneyChannel.fr@SD",
-"id": "DisneyChannel.fr",
-"name": "Disney Channel",
-"plain": "Disney Channel",
-"group": "Jeunesse FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4f2141990f69df99.png",
-"logo_src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
-"url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5",
 "referrer": null,
 "user_agent": null
 },
@@ -7817,8 +7757,8 @@
 "name": "Legislative Assembly of Ontario",
 "plain": "Legislative Assembly of Ontario",
 "group": "Parlementaire FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d715b1242f5b24a1.png",
-"logo_src": "https://i.imgur.com/n24MrsX.png",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9599ec2d74c693f9.png",
+"logo_src": "https://i.imgur.com/xKXs6ER.png",
 "url": "https://temp3.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8",
 "referrer": null,
 "user_agent": null
@@ -8480,6 +8420,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e7f8d7906158b498.png",
 "logo_src": "https://i.imgur.com/FM9FVAG.png",
 "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "Savoirmedia.ca@CFTUDT",
+"id": "Savoirmedia.ca",
+"name": "Savoir media (CFTU-DT) [360p]",
+"plain": "Savoir media",
+"group": "Éducation FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8bc22467072430fb.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Savoir_m%C3%A9dia_logo_3.png",
+"url": "https://hls.savoir.media/live/stream.m3u8",
 "referrer": null,
 "user_agent": null
 }
