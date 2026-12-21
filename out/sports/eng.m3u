@@ -33,6 +33,10 @@ https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
 https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
 #EXTINF:-1 tvg-id="CricketGold.au" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ac08683248587d90.png" tvg-country="AU" group-title="Sports English",Cricket Gold [1080p]
 https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
+#EXTINF:-1 tvg-id="DAZN1.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a76007992295655b.png" tvg-country="UK" group-title="Sports English",DAZN 1 (Spain)
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
+#EXTINF:-1 tvg-id="DAZN3.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/782b800ebf671c93.png" tvg-country="UK" group-title="Sports English",DAZN 3 (Spain) [1080p]
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
 #EXTINF:-1 tvg-id="DAZNCombat.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/220827cb4941f7ec.png" tvg-country="UK" group-title="Sports English",DAZN Combat [684p]
 https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
 #EXTINF:-1 tvg-id="DDSports.in" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d35d0221f30e1ddc.png" tvg-country="IN" group-title="Sports English",DD Sports (HD) [1080p]
@@ -43,12 +47,16 @@ https://na.linear.zype.com/e0bd0e23-a958-4e43-8164-4f2fef8876a8/fd3614bd-90bf-45
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/eb33d88b016be550.png" tvg-country="US" group-title="Sports English",ESPN 2 (HD) [720p]
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
-#EXTINF:-1 tvg-id="ESPN.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6d1b915768da0c7a.png" tvg-country="US" group-title="Sports English",ESPN [720p] {Geo-blocked}
-http://212.5.144.156:8080/espn/index.m3u8
+#EXTINF:-1 tvg-id="ESPN2.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/eb33d88b016be550.png" tvg-country="US" group-title="Sports English",ESPN 2 [1080p]
+http://23.237.104.27:8080/USA_ESPN2/index.m3u8
+#EXTINF:-1 tvg-id="ESPN.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6d1b915768da0c7a.png" tvg-country="US" group-title="Sports English",ESPN [1080p]
+http://23.237.104.27:8080/USA_ESPN1/index.m3u8
 #EXTINF:-1 tvg-id="ESPN8TheOcho.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/14b40782dc80b8f9.png" tvg-country="US" group-title="Sports English",ESPN8: The Ocho [1080p]
 https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
 #EXTINF:-1 tvg-id="ESPNU.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/68fd87aad28a3f3d.png" tvg-country="US" group-title="Sports English",ESPNU (HD) [720p]
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
+#EXTINF:-1 tvg-id="ESPNU.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/68fd87aad28a3f3d.png" tvg-country="US" group-title="Sports English",ESPNU [720p]
+http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8
 #EXTINF:-1 tvg-id="Eurosport1.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4d386824c55a36aa.png" tvg-country="FR" group-title="Sports English",Eurosport 1 (UK) [720p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="Eurosport2.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9258b96c7f06b638.png" tvg-country="FR" group-title="Sports English",Eurosport 2 (UK) [540p]
@@ -84,6 +92,8 @@ https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playl
 https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
 #EXTINF:-1 tvg-id="FoxSports1.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d728ffcc3e5b2c25.png" tvg-country="US" group-title="Sports English",Fox Sports 1 [720p]
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+#EXTINF:-1 tvg-id="FoxSports2.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/0d824c5c46d40c27.png" tvg-country="US" group-title="Sports English",Fox Sports 2 [1080p]
+http://23.237.104.27:8080/USA_FS1/index.m3u8
 #EXTINF:-1 tvg-id="FoxSportsNews.au" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/937137cfaf8d70b2.png" tvg-country="AU" group-title="Sports English",Fox Sports News [1080p]
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
 #EXTINF:-1 tvg-id="FTFSports.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4bbdd31af7896beb.png" tvg-country="US" group-title="Sports English",FTF Sports [720p]
@@ -138,8 +148,12 @@ https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id="NBCSportsNOW.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/bf6c4142f9701139.png" tvg-country="US" group-title="Sports English",NBC Sports NOW [1080p]
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
+#EXTINF:-1 tvg-id="NESN.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f83f3400d2801d51.png" tvg-country="US" group-title="Sports English",NESN [1080p]
+http://23.237.104.106:8080/USA_NESN/index.m3u8
 #EXTINF:-1 tvg-id="NFLChannel.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8322908020049314.png" tvg-country="US" group-title="Sports English",NFL Channel [720p]
 https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
+#EXTINF:-1 tvg-id="NFLNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4f2bbc13e6c98c10.png" tvg-country="US" group-title="Sports English",NFL Network [1080p]
+http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/187f3c546af53303.png" tvg-country="RO" group-title="Sports English",NHL AntenaPlay [576p] {Not 24/7}
 https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
 #EXTINF:-1 tvg-id="NHLNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a8f38a8fb4c41fe6.png" tvg-country="US" group-title="Sports English",NHL Network [1080p]
@@ -186,8 +200,12 @@ https://jmp2.uk/plu-6357f3de3643ba0007bc0b50.m3u8
 https://jmp2.uk/plu-6357f33cb51d2d00077927c6.m3u8
 #EXTINF:-1 tvg-id="PokerGo.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/59b94e83ea96e613.png" tvg-country="US" group-title="Sports English",PokerGo
 https://jmp2.uk/plu-5fc54366b04b2300072e31af.m3u8
+#EXTINF:-1 tvg-id="PremierSports1.ie" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c923078f5670f86e.png" tvg-country="IE" group-title="Sports English",Premier Sports 1 [1080p]
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8
 #EXTINF:-1 tvg-id="PremierSports2.ph" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/78f6962ad2f1d658.png" tvg-country="PH" group-title="Sports English",Premier Sports 2 [1080p]
 https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
+#EXTINF:-1 tvg-id="PremierSports2.ie" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8e316facdc9c40eb.png" tvg-country="IE" group-title="Sports English",Premier Sports 2 [720p]
+http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8
 #EXTINF:-1 tvg-id="PremierSports.ph" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/0fd8426ee10106f4.png" tvg-country="PH" group-title="Sports English",Premier Sports [1080p]
 https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
 #EXTINF:-1 tvg-id="RACERInternational.pl" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9c8537ab4708300f.png" tvg-country="PL" group-title="Sports English",RACER International [1080p]
@@ -309,7 +327,7 @@ http://88.212.7.14/live/wsport_atk/index.m3u8
 #EXTINF:-1 tvg-id="Willow.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c11979555a24a321.png" tvg-country="US" group-title="Sports English",Willow [720p]
 https://tvsen5.aynaott.com/willowhd/index.m3u8
 #EXTINF:-1 tvg-id="WillowSports.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/08307d19622ad34a.png" tvg-country="US" group-title="Sports English",Willow Sports [1080p]
-https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8
+https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
 #EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ac30057eb9629fd0.png" tvg-country="US" group-title="Sports English",World Poker Tour (Poland) [1080p]
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/playlist.m3u8?ads.xumo_channelId=88883102
 #EXTINF:-1 tvg-id="WorldPokerTour.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ac30057eb9629fd0.png" tvg-country="US" group-title="Sports English",World Poker Tour (UK) [1080p]

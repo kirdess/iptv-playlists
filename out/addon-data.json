@@ -84,6 +84,18 @@
 "user_agent": null
 },
 {
+"key": "AflamTV.ma@SD",
+"id": "AflamTV.ma",
+"name": "Aflam TV [720p]",
+"plain": "Aflam TV",
+"group": "1 Films FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8993a2a5e4b5eafe.png",
+"logo_src": "https://i.imgur.com/XqQxO9J.png",
+"url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "AnimationVideoPhotoWebTV.fr@HD",
 "id": "AnimationVideoPhotoWebTV.fr",
 "name": "AnimationVideoPhoto WebTV [720p]",
@@ -440,6 +452,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/72340419db5d0b30.png",
 "logo_src": "https://i.imgur.com/4CJIDKQ.png",
 "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "WarnerTV.fr@SD",
+"id": "WarnerTV.fr",
+"name": "Warner TV",
+"plain": "Warner TV",
+"group": "1 Films FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e239fcb35beda5cd.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",
+"url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -1140,6 +1164,30 @@
 "user_agent": null
 },
 {
+"key": "DAZN1.uk@Spain",
+"id": "DAZN1.uk",
+"name": "DAZN 1 (Spain)",
+"plain": "DAZN 1",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a76007992295655b.png",
+"logo_src": "https://i.imgur.com/2Z2EmZF.png",
+"url": "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "DAZN3.uk@Spain",
+"id": "DAZN3.uk",
+"name": "DAZN 3 (Spain) [1080p]",
+"plain": "DAZN 3",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/782b800ebf671c93.png",
+"logo_src": "https://i.imgur.com/2rXsq2m.png",
+"url": "http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "DAZNCombat.uk@SD",
 "id": "DAZNCombat.uk",
 "name": "DAZN Combat [684p]",
@@ -1200,14 +1248,26 @@
 "user_agent": null
 },
 {
+"key": "ESPN2.us@SD",
+"id": "ESPN2.us",
+"name": "ESPN 2 [1080p]",
+"plain": "ESPN 2",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/eb33d88b016be550.png",
+"logo_src": "https://i.imgur.com/00tsvjE.png",
+"url": "http://23.237.104.27:8080/USA_ESPN2/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "ESPN.us@SD",
 "id": "ESPN.us",
-"name": "ESPN [720p] {Geo-blocked}",
+"name": "ESPN [1080p]",
 "plain": "ESPN",
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6d1b915768da0c7a.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-"url": "http://212.5.144.156:8080/espn/index.m3u8",
+"url": "http://23.237.104.27:8080/USA_ESPN1/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -1232,6 +1292,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/68fd87aad28a3f3d.png",
 "logo_src": "https://i.imgur.com/HiBrysh.png",
 "url": "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "ESPNU.us@SD",
+"id": "ESPNU.us",
+"name": "ESPNU [720p]",
+"plain": "ESPNU",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/68fd87aad28a3f3d.png",
+"logo_src": "https://i.imgur.com/HiBrysh.png",
+"url": "http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -1436,6 +1508,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d728ffcc3e5b2c25.png",
 "logo_src": "https://i.imgur.com/O9BapV9.png",
 "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "FoxSports2.us@HD",
+"id": "FoxSports2.us",
+"name": "Fox Sports 2 [1080p]",
+"plain": "Fox Sports 2",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/0d824c5c46d40c27.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/FS2_logo_2015.svg/960px-FS2_logo_2015.svg.png",
+"url": "http://23.237.104.27:8080/USA_FS1/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -1764,6 +1848,18 @@
 "user_agent": null
 },
 {
+"key": "NESN.us@SD",
+"id": "NESN.us",
+"name": "NESN [1080p]",
+"plain": "NESN",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f83f3400d2801d51.png",
+"logo_src": "https://i.imgur.com/Lv1bUG5.png",
+"url": "http://23.237.104.106:8080/USA_NESN/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "NFLChannel.us@SD",
 "id": "NFLChannel.us",
 "name": "NFL Channel [720p]",
@@ -1772,6 +1868,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8322908020049314.png",
 "logo_src": "https://i.imgur.com/mPGtwAP.png",
 "url": "https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "NFLNetwork.us@SD",
+"id": "NFLNetwork.us",
+"name": "NFL Network [1080p]",
+"plain": "NFL Network",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4f2bbc13e6c98c10.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",
+"url": "http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -2052,6 +2160,18 @@
 "user_agent": null
 },
 {
+"key": "PremierSports1.ie@SD",
+"id": "PremierSports1.ie",
+"name": "Premier Sports 1 [1080p]",
+"plain": "Premier Sports 1",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c923078f5670f86e.png",
+"logo_src": "https://i.imgur.com/eOybZMU.png",
+"url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "PremierSports2.ph@SD",
 "id": "PremierSports2.ph",
 "name": "Premier Sports 2 [1080p]",
@@ -2060,6 +2180,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/78f6962ad2f1d658.png",
 "logo_src": "https://i.imgur.com/UQeXWd2.png",
 "url": "https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "PremierSports2.ie@SD",
+"id": "PremierSports2.ie",
+"name": "Premier Sports 2 [720p]",
+"plain": "Premier Sports 2",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8e316facdc9c40eb.png",
+"logo_src": "https://i.imgur.com/Fx1n84p.png",
+"url": "http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -2743,7 +2875,7 @@
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/08307d19622ad34a.png",
 "logo_src": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
-"url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8",
+"url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -3113,7 +3245,7 @@
 "name": "Teletoon+",
 "plain": "Teletoon+",
 "group": "Animation FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/fe0beffe4759a441.png",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8eb41841df511d4a.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png",
 "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8",
 "referrer": null,
@@ -3864,6 +3996,18 @@
 "user_agent": null
 },
 {
+"key": "TeleMaroc.ma@SD",
+"id": "TeleMaroc.ma",
+"name": "Tele Maroc [1080p]",
+"plain": "Tele Maroc",
+"group": "Culture FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/2ef28abb821eef2e.png",
+"logo_src": "https://freebox.cdn.scw.iliad.fr/medium_Tele_Maroc_900x800_ffdee4d2e4.png",
+"url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "Telepace2.it@SD",
 "id": "Telepace2.it",
 "name": "Telepace 2 [1080p]",
@@ -4073,7 +4217,7 @@
 "name": "Discovery Channel",
 "plain": "Discovery Channel",
 "group": "Divertissement FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5b23819880c5b8bf.png",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/bace419ca482c30c.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png",
 "url": "http://edge01.cdn.omxx.net/live/fr/fr/discovery/discovery_world/index.m3u8",
 "referrer": null,
@@ -4316,6 +4460,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/59ee6d52a45bfecd.png",
 "logo_src": "https://i.imgur.com/xeTtup8.png",
 "url": "https://tv2.fastcast4u.com:3238/live/radiotelebostonlive.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "TeleMaroc.ma@SD",
+"id": "TeleMaroc.ma",
+"name": "Tele Maroc [1080p]",
+"plain": "Tele Maroc",
+"group": "Divertissement FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/2ef28abb821eef2e.png",
+"logo_src": "https://freebox.cdn.scw.iliad.fr/medium_Tele_Maroc_900x800_ffdee4d2e4.png",
+"url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -5292,6 +5448,18 @@
 "user_agent": null
 },
 {
+"key": "LaayouneTV.ma@SD",
+"id": "LaayouneTV.ma",
+"name": "Laayoune TV [720p]",
+"plain": "Laayoune TV",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/decf890fdbfe5ada.png",
+"logo_src": "https://www.snrt.ma/sites/default/files/2023-04/laayoune.png",
+"url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "LauraDaveMediaTV.cm@SD",
 "id": "LauraDaveMediaTV.cm",
 "name": "Laura Dave Media TV [720p]",
@@ -5422,6 +5590,18 @@
 "url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
 "referrer": null,
 "user_agent": null
+},
+{
+"key": "ORTBTV.bj@SD",
+"id": "ORTBTV.bj",
+"name": "ORTB TV [1080i]",
+"plain": "ORTB TV",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/1343595bf748d343.png",
+"logo_src": "https://i.imgur.com/o6zAR88.png",
+"url": "https://strhls.streamakaci.tv/ortb/ortb1-multi/playlist.m3u8",
+"referrer": null,
+"user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Safari/537.36"
 },
 {
 "key": "ORTM1.ml@SD",
@@ -5936,6 +6116,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/aaec3a602d2d7b1a.png",
 "logo_src": "https://academie.kasumay.international/ico/radiomulhouse.png",
 "url": "https://tvs.kasumay.international/hls/radiomulhouse.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "TV1.dz@SD",
+"id": "TV1.dz",
+"name": "TV1 [1080p]",
+"plain": "TV1",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9b900e1e79c39aba.png",
+"logo_src": "https://i.imgur.com/F0DOrxX.png",
+"url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/program_national/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -6804,6 +6996,18 @@
 "user_agent": null
 },
 {
+"key": "TeleMaroc.ma@SD",
+"id": "TeleMaroc.ma",
+"name": "Tele Maroc [1080p]",
+"plain": "Tele Maroc",
+"group": "Infos FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/2ef28abb821eef2e.png",
+"logo_src": "https://freebox.cdn.scw.iliad.fr/medium_Tele_Maroc_900x800_ffdee4d2e4.png",
+"url": "http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "TV5MondeInfo.fr@SD",
 "id": "TV5MondeInfo.fr",
 "name": "TV5Monde Info [1080p]",
@@ -7109,7 +7313,7 @@
 "name": "Teletoon+",
 "plain": "Teletoon+",
 "group": "Jeunesse FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/fe0beffe4759a441.png",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8eb41841df511d4a.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/T%C3%A9l%C3%A9toon%2B_Logo.png/960px-T%C3%A9l%C3%A9toon%2B_Logo.png",
 "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/teletoon/index.m3u8",
 "referrer": null,
@@ -7514,26 +7718,14 @@
 {
 "key": "Mezzo.fr@SD",
 "id": "Mezzo.fr",
-"name": "Mezzo",
+"name": "Mezzo [1080p]",
 "plain": "Mezzo",
 "group": "Musique FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/626e4c82e0b8c69b.png",
 "logo_src": "https://i.imgur.com/auNdGeW.png",
-"url": "http://92.180.26.103/stream/62/index.m3u8",
+"url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8",
 "referrer": null,
-"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
-},
-{
-"key": "MezzoLive.fr@SD",
-"id": "MezzoLive.fr",
-"name": "Mezzo Live",
-"plain": "Mezzo Live",
-"group": "Musique FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/0e69e346bc3132ea.png",
-"logo_src": "https://i.imgur.com/H9ytKPN.png",
-"url": "http://45.84.187.172:3001/udp/239.10.10.76:5000",
-"referrer": null,
-"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
+"user_agent": null
 },
 {
 "key": "NRJHits.fr@SD",
