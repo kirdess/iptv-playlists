@@ -17,14 +17,14 @@ https://live.creacast.com/iltv/smil:iltv.smil/playlist.m3u8
 http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MyTVChannel.cm" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9224de251b3bbffc.png" tvg-country="CM" group-title="Autres",My TV Channel [720p] {Not 24/7}
 http://connectiktv.ddns.net:5000/mytvchannel/@mytvchannel/playlist.m3u8
-#EXTINF:-1 tvg-id="PiwiPlus.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/b63607f764189531.png" tvg-country="FR" group-title="Autres",Piwi+ [720p]
-http://edge01.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
+#EXTINF:-1 tvg-id="PiwiPlus.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/b63607f764189531.png" tvg-country="FR" group-title="Autres",Piwi+ [1080p]
+http://edge02.cdn.omxx.net/live/fr/fr/unit/piwi_hd/index.m3u8
 #EXTINF:-1 tvg-id="PlanetePlus.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e88cc34202a6babb.png" tvg-country="FR" group-title="Autres",Planete+ [1080p]
-http://edge01.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/planete/index.m3u8
 #EXTINF:-1 tvg-id="PlanetePlusAventure.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c9c998c88872e083.png" tvg-country="FR" group-title="Autres",Planete+ Aventure [1080p]
-http://edge01.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8
-#EXTINF:-1 tvg-id="RFMTV.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ee644bc090a311b3.png" tvg-country="FR" group-title="Autres",RFM TV [504p]
-http://edge01.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/planete_a_e_hd/index.m3u8
+#EXTINF:-1 tvg-id="RFMTV.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ee644bc090a311b3.png" tvg-country="FR" group-title="Autres",RFM TV [1080p]
+http://edge02.cdn.omxx.net/live/fr/fr/unit/rfm_tv/index.m3u8
 #EXTINF:-1 tvg-id="RMCDecouverte.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8a16f0c3c6e89f59.png" tvg-country="FR" group-title="Autres",RMC Decouverte [1080p]
 https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
 #EXTINF:-1 tvg-id="RMCStory.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/438dc7f48dc86cbd.png" tvg-country="FR" group-title="Autres",RMC Story [1080p]
@@ -54,7 +54,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3
 #EXTINF:-1 tvg-id="TVLux.be" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/dba6b6d70fadab7b.png" tvg-country="BE" group-title="Autres",TV Lux [1080p]
 https://tvlocales-live.freecaster.com/tvlux/95d2f632-0780-4ac1-9895-9e50212dd3b6/95d2f632-0780-4ac1-9895-9e50212dd3b6.isml/master.m3u8
 #EXTINF:-1 tvg-id="TV5Monde.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/28cd579a6ded652e.png" tvg-country="FR" group-title="Autres",TV5 Monde [1080p]
-http://edge01.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
+http://edge02.cdn.omxx.net/live/fr/fr/unit/tv5_monde/index.m3u8
 #EXTINF:-1 tvg-id="TV5MondeAfrica.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/62ad7b24b0ff0914.png" tvg-country="FR" group-title="Autres",TV5Monde Africa [720p]
 http://5.9.121.178/tv5monde/index.m3u8
 #EXTINF:-1 tvg-id="TV5MondeAsia.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/0ebe047c9f541403.png" tvg-country="FR" group-title="Autres",TV5Monde Asia [1080p]

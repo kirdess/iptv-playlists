@@ -65,6 +65,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playli
 https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
 #EXTINF:-1 tvg-id="F1Channel.ie" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/129f327e580f9ae1.png" tvg-country="IE" group-title="Sports English",F1 Channel [1080p] {Geo-blocked}
 https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="FanDuelTV.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4ede2c8819531ece.png" tvg-country="US" group-title="Sports English",FanDuel TV [720p]
+http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8
 #EXTINF:-1 tvg-id="FastFunBox.nl" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/84c90c0a7e91e2ff.png" tvg-country="NL" group-title="Sports English",Fast&FunBox
 https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
 #EXTINF:-1 tvg-id="FBTV.tr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/eced23b4d7ea3ba1.png" tvg-country="TR" group-title="Sports English",FB TV [720p]
