@@ -799,7 +799,7 @@
 "group": "3 Sports FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/b57d5c4d26ad5d63.png",
 "logo_src": "https://i.imgur.com/Vtk2cGI.png",
-"url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8",
+"url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fr_hd/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -989,7 +989,7 @@
 "name": "ACC Network [1080p]",
 "plain": "ACC Network",
 "group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a81d2cd0f1fd7b94.png",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5dad70b2df06322f.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/ACC_Network_ESPN_logo.svg/960px-ACC_Network_ESPN_logo.svg.png",
 "url": "http://23.237.104.106:8080/USA_ACCN/index.m3u8",
 "referrer": null,
@@ -1039,7 +1039,7 @@
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/74d6e09e23a8e79a.png",
 "logo_src": "https://i.imgur.com/uqVwDrB.png",
-"url": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8",
+"url": "http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -1094,12 +1094,12 @@
 {
 "key": "BigTenNetwork.us@SD",
 "id": "BigTenNetwork.us",
-"name": "Big Ten Network [720p]",
+"name": "Big Ten Network [1080p]",
 "plain": "Big Ten Network",
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/88d64e8079eb78b4.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png",
-"url": "http://23.237.104.106:8080/USA_BTN/index.m3u8",
+"url": "http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -1848,6 +1848,18 @@
 "user_agent": null
 },
 {
+"key": "NBATVCanada.ca@SD",
+"id": "NBATVCanada.ca",
+"name": "NBA TV Canada [1080p]",
+"plain": "NBA TV Canada",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5c72141975b5e47d.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/en/a/a4/NBA_TV_Canada_2020.png",
+"url": "http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "NBCSportsNOW.us@SD",
 "id": "NBCSportsNOW.us",
 "name": "NBC Sports NOW [1080p]",
@@ -2412,18 +2424,6 @@
 "user_agent": null
 },
 {
-"key": "SKITV.ch@SD",
-"id": "SKITV.ch",
-"name": "SKI TV [1080p] {Not 24/7}",
-"plain": "SKI TV",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e62110a557f14054.png",
-"logo_src": "https://i.imgur.com/S6qgwLG.png",
-"url": "https://d2xeo83q8fcni6.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/SkiTV-SportsTribal/193.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "SkyRacing1.au@SD",
 "id": "SkyRacing1.au",
 "name": "Sky Racing 1 [720p]",
@@ -2696,18 +2696,6 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/452f0c3a488e189c.png",
 "logo_src": "https://i.imgur.com/xwntWOP.png",
 "url": "https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "TheCyclingChannel.at@SD",
-"id": "TheCyclingChannel.at",
-"name": "The Cycling Channel",
-"plain": "The Cycling Channel",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d067922b61f73b59.png",
-"logo_src": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpbjHW_j4DfsuAn4278ebtzhibMvY7KSOyow&s",
-"url": "https://cyclingtv.playout.vju.tv/cyclingtv/main.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -3552,6 +3540,18 @@
 "user_agent": null
 },
 {
+"key": "Tipik.be@SD",
+"id": "Tipik.be",
+"name": "Tipik [1080p]",
+"plain": "Tipik",
+"group": "Autres FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a646020cd9dd0ab6.png",
+"logo_src": "https://i.imgur.com/LKLjnrp.png",
+"url": "http://41.205.93.154/TIPIK/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "TiVi5Monde.fr@SD",
 "id": "TiVi5Monde.fr",
 "name": "TiVi5 Monde {Geo-blocked}",
@@ -3972,18 +3972,6 @@
 "user_agent": null
 },
 {
-"key": "MuseumTVFrench.fr@SD",
-"id": "MuseumTVFrench.fr",
-"name": "Museum TV French {Geo-blocked}",
-"plain": "Museum TV French",
-"group": "Culture FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/89190eba9464982c.png",
-"logo_src": "https://i.imgur.com/WbjURLo.png",
-"url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01492-secomsasmediart-museumtv-eng-samsungit/playlist.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "OneNationTV.sn@SD",
 "id": "OneNationTV.sn",
 "name": "One Nation TV [720p] {Not 24/7}",
@@ -4268,6 +4256,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5d2591aced45020e.png",
 "logo_src": "https://i.imgur.com/PsYPzNc.png",
 "url": "http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "LaUne.be@SD",
+"id": "LaUne.be",
+"name": "La Une [1080p]",
+"plain": "La Une",
+"group": "Divertissement FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/0846fddc8b4cd0ef.png",
+"logo_src": "https://i.imgur.com/jMwZp7z.png",
+"url": "http://41.205.93.154/LA-UNE/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -5119,7 +5119,7 @@
 "group": "Généraliste FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5d131061f08e5462.png",
 "logo_src": "https://i.imgur.com/33rf7KV.png",
-"url": "http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8",
+"url": "http://edge02.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -6079,7 +6079,7 @@
 "group": "Généraliste FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9baed2eac0bf8c5c.png",
 "logo_src": "https://i.imgur.com/EePmh2R.png",
-"url": "http://edge01.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8",
+"url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/tunisna/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -6134,7 +6134,7 @@
 {
 "key": "TV1.dz@SD",
 "id": "TV1.dz",
-"name": "TV1 [1080p]",
+"name": "TV1 [720p]",
 "plain": "TV1",
 "group": "Généraliste FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9b900e1e79c39aba.png",
@@ -7368,18 +7368,6 @@
 "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
 },
 {
-"key": "FashionTV.br@SD",
-"id": "FashionTV.br",
-"name": "FashionTV [720p]",
-"plain": "FashionTV",
-"group": "Lifestyle FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5f01e4be12c4f392.png",
-"logo_src": "https://i.imgur.com/cZWKyuM.png",
-"url": "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "FashionTVParisLOriginal.fr@SD",
 "id": "FashionTVParisLOriginal.fr",
 "name": "FashionTV Paris L'Original [1080p]",
@@ -7544,18 +7532,6 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/65853f58566ed929.png",
 "logo_src": "https://i.imgur.com/86VXni8.jpeg",
 "url": "https://video1.getstreamhosting.com:1936/8212/8212/playlist.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "ClubbingTV.us@France",
-"id": "ClubbingTV.us",
-"name": "Clubbing TV (France)",
-"plain": "Clubbing TV",
-"group": "Musique FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3202cf204cd0de6b.png",
-"logo_src": "https://i.imgur.com/MyiA92q.png",
-"url": "https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8",
 "referrer": null,
 "user_agent": null
 },

@@ -3,7 +3,7 @@
 https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1 tvg-id="ACCDigitalNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ab179f38a14435d9.png" tvg-country="US" group-title="Sports English",ACC Digital Network [1080p]
 https://raycom-accdn-firetv.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ACCNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a81d2cd0f1fd7b94.png" tvg-country="US" group-title="Sports English",ACC Network [1080p]
+#EXTINF:-1 tvg-id="ACCNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5dad70b2df06322f.png" tvg-country="US" group-title="Sports English",ACC Network [1080p]
 http://23.237.104.106:8080/USA_ACCN/index.m3u8
 #EXTINF:-1 tvg-id="ACLCornholeTV.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/cefbbb3937025beb.png" tvg-country="US" group-title="Sports English",ACL Cornhole TV [1080p]
 https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
@@ -12,7 +12,7 @@ https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_
 #EXTINF:-1 tvg-id="AntenaPlayEvents.ro" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/828892cb07fb240e.png" tvg-country="RO" group-title="Sports English",AntenaPlay Events [576p] {Not 24/7}
 https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8
 #EXTINF:-1 tvg-id="beINSportsEnglish1.qa" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/74d6e09e23a8e79a.png" tvg-country="QA" group-title="Sports English",beIN Sports English 1 [1080p]
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_en_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSportsEnglish2.qa" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4cae722adfc6c9ed.png" tvg-country="QA" group-title="Sports English",beIN Sports English 2
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d27a6b9efad96712.png" tvg-country="US" group-title="Sports English",beIN SPORTS XTRA [1080p]
@@ -21,8 +21,8 @@ https://bein-xtra-bein.amagi.tv/playlist.m3u8
 https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BellatorMMA.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/092c1af842da9df5.png" tvg-country="US" group-title="Sports English",Bellator MMA
 https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
-#EXTINF:-1 tvg-id="BigTenNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/88d64e8079eb78b4.png" tvg-country="US" group-title="Sports English",Big Ten Network [720p]
-http://23.237.104.106:8080/USA_BTN/index.m3u8
+#EXTINF:-1 tvg-id="BigTenNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/88d64e8079eb78b4.png" tvg-country="US" group-title="Sports English",Big Ten Network [1080p]
+http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8
 #EXTINF:-1 tvg-id="BilliardTV.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/28041a9897fce02d.png" tvg-country="US" group-title="Sports English",Billiard TV [1080p] {Geo-blocked}
 https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
 #EXTINF:-1 tvg-id="BrondbyTV.se" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6d89267bfc77ddeb.png" tvg-country="SE" group-title="Sports English",Brondby TV
@@ -148,6 +148,8 @@ https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGc
 https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="NBATV.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4e1aa6e1538fbe84.png" tvg-country="US" group-title="Sports English",NBA TV [720p]
 http://23.237.104.106:8080/USA_NBA/index.m3u8
+#EXTINF:-1 tvg-id="NBATVCanada.ca" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5c72141975b5e47d.png" tvg-country="CA" group-title="Sports English",NBA TV Canada [1080p]
+http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
 #EXTINF:-1 tvg-id="NBCSportsNOW.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/bf6c4142f9701139.png" tvg-country="US" group-title="Sports English",NBC Sports NOW [1080p]
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
 #EXTINF:-1 tvg-id="NESN.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f83f3400d2801d51.png" tvg-country="US" group-title="Sports English",NESN [1080p]
@@ -242,8 +244,6 @@ http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
 http://85.117.61.84/setanta2/index.m3u8
 #EXTINF:-1 tvg-id="SharjahSports.ae" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9f5778a15bcae837.png" tvg-country="AE" group-title="Sports English",Sharjah Sports [1080p] {Geo-blocked}
 https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="SKITV.ch" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e62110a557f14054.png" tvg-country="CH" group-title="Sports English",SKI TV [1080p] {Not 24/7}
-https://d2xeo83q8fcni6.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/SkiTV-SportsTribal/193.m3u8
 #EXTINF:-1 tvg-id="SkyRacing1.au" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ea261577fb5ddb8c.png" tvg-country="AU" group-title="Sports English",Sky Racing 1 [720p]
 https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 #EXTINF:-1 tvg-id="SkyRacing2.au" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d7da2308720d2219.png" tvg-country="AU" group-title="Sports English",Sky Racing 2 [720p] {Geo-blocked}
@@ -296,8 +296,6 @@ https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
 #EXTINF:-1 tvg-id="TheCowboyChannelCanada.ca" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/452f0c3a488e189c.png" tvg-country="CA" group-title="Sports English",The Cowboy Channel Canada [1080p]
 https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
-#EXTINF:-1 tvg-id="TheCyclingChannel.at" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d067922b61f73b59.png" tvg-country="AT" group-title="Sports English",The Cycling Channel
-https://cyclingtv.playout.vju.tv/cyclingtv/main.m3u8
 #EXTINF:-1 tvg-id="TraceSportStars.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/dcce961ec840aa5c.png" tvg-country="FR" group-title="Sports English",Trace Sport Stars (SD)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36

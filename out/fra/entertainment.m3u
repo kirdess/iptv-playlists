@@ -35,6 +35,8 @@ https://mistserver.evi-tv.com/hls/evi_tv_live/index.m3u8
 https://playtv4k.live/live/gtv1/index.m3u8
 #EXTINF:-1 tvg-id="KC2.rw" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5d2591aced45020e.png" tvg-country="RW" group-title="Divertissement",KC2 [720p] {Not 24/7}
 http://197.243.19.131:1935/kc2/kc2/chunklist.m3u8
+#EXTINF:-1 tvg-id="LaUne.be" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/0846fddc8b4cd0ef.png" tvg-country="BE" group-title="Divertissement",La Une [1080p]
+http://41.205.93.154/LA-UNE/index.m3u8
 #EXTINF:-1 tvg-id="M6.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/16777d7a08577aae.png" tvg-country="FR" group-title="Divertissement",M6 (HD) [1080p]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3
 http://99.27.51.147:8080/M6/index.m3u8
