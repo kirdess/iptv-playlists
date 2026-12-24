@@ -2,7 +2,7 @@
 
 | Playlist | Chaînes | Avec programme TV |
 |---|---|---|
-| `fra/all.m3u` | 517 | 267 |
+| `fra/all.m3u` | 516 | 268 |
 | `fra/animation.m3u` | 10 | 8 |
 | `fra/auto.m3u` | 1 | 1 |
 | `fra/business.m3u` | 5 | 2 |
@@ -20,17 +20,17 @@
 | `fra/lifestyle.m3u` | 11 | 6 |
 | `fra/movies.m3u` | 33 | 25 |
 | `fra/music.m3u` | 48 | 23 |
-| `fra/news.m3u` | 57 | 29 |
+| `fra/news.m3u` | 57 | 30 |
 | `fra/outdoor.m3u` | 1 | 0 |
 | `fra/relax.m3u` | 1 | 1 |
-| `fra/religious.m3u` | 45 | 5 |
+| `fra/religious.m3u` | 44 | 5 |
 | `fra/science.m3u` | 2 | 2 |
 | `fra/series.m3u` | 26 | 23 |
 | `fra/sports.m3u` | 15 | 12 |
 | `fra/travel.m3u` | 1 | 1 |
 | `fra/undefined.m3u` | 40 | 33 |
 | `sports/fra.m3u` | 15 | 12 |
-| `sports/eng.m3u` | 165 | 84 |
+| `sports/eng.m3u` | 162 | 84 |
 | `sports/combat.m3u` | 16 | 6 |
 | `custom/ma-selection.m3u` | 6 | 5 |
-| `tout.m3u` | 732 | 379 |
+| `tout.m3u` | 728 | 380 |
