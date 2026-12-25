@@ -1056,6 +1056,18 @@
 "user_agent": null
 },
 {
+"key": "beINSportsUSA.us@SD",
+"id": "beINSportsUSA.us",
+"name": "beIN Sports USA [1080p]",
+"plain": "beIN Sports USA",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/288d9815cdba8dc6.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/BeIN_Sports_logo_%28horizontal_version%29.svg/960px-BeIN_Sports_logo_%28horizontal_version%29.svg.png",
+"url": "http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "beINSPORTSXTRA.us@SD",
 "id": "beINSPORTSXTRA.us",
 "name": "beIN SPORTS XTRA [1080p]",
@@ -1148,6 +1160,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5e639aea0ba8a993.png",
 "logo_src": "https://i.imgur.com/q8BENJg.png",
 "url": "https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "CBSSportsNetworkUSA.us@HD",
+"id": "CBSSportsNetworkUSA.us",
+"name": "CBS Sports Network USA (HD) [1080p]",
+"plain": "CBS Sports Network USA",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ba566a254be6711e.png",
+"logo_src": "https://i.imgur.com/A8CnA8g.png",
+"url": "http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -1658,12 +1682,12 @@
 {
 "key": "GolfChannel.us@SD",
 "id": "GolfChannel.us",
-"name": "Golf Channel [576p]",
+"name": "Golf Channel [1080p]",
 "plain": "Golf Channel",
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/0c21381b9290a5c5.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Golf_Channel_logo_2025.svg/960px-Golf_Channel_logo_2025.svg.png",
-"url": "https://tvsen6.aynaott.com/golfchannel/index.m3u8",
+"url": "http://edge02.cdn.omxx.net/live/en/us/unit/golf_channel/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -1764,6 +1788,18 @@
 "user_agent": null
 },
 {
+"key": "MLBNetwork.us@SD",
+"id": "MLBNetwork.us",
+"name": "MLB Network [1080p]",
+"plain": "MLB Network",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/22b0b9cc21151db1.png",
+"logo_src": "https://i.imgur.com/sA5V39D.png",
+"url": "http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "MMATV.us@SD",
 "id": "MMATV.us",
 "name": "MMA TV [576p]",
@@ -1860,6 +1896,30 @@
 "user_agent": null
 },
 {
+"key": "NBCSportsBoston.us@SD",
+"id": "NBCSportsBoston.us",
+"name": "NBC Sports Boston [1080p]",
+"plain": "NBC Sports Boston",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a5b1cb8e3f0e8936.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/NBC_Sports_Boston.png/960px-NBC_Sports_Boston.png",
+"url": "http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "NBCSportsCaliforniaPlus.us@HD",
+"id": "NBCSportsCaliforniaPlus.us",
+"name": "NBC Sports California Plus [1080p] {Not 24/7}",
+"plain": "NBC Sports California Plus",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f6a319b483bc3af5.png",
+"logo_src": "",
+"url": "http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "NBCSportsNOW.us@SD",
 "id": "NBCSportsNOW.us",
 "name": "NBC Sports NOW [1080p]",
@@ -1908,6 +1968,18 @@
 "user_agent": null
 },
 {
+"key": "NFLRedZone.us@SD",
+"id": "NFLRedZone.us",
+"name": "NFL RedZone [1080p] {Not 24/7}",
+"plain": "NFL RedZone",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/842371d6e4f4d90c.png",
+"logo_src": "https://i.imgur.com/5lPqQj5.png",
+"url": "http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "NHLAntenaPlay.ro@SD",
 "id": "NHLAntenaPlay.ro",
 "name": "NHL AntenaPlay [576p] {Not 24/7}",
@@ -1927,7 +1999,7 @@
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a8f38a8fb4c41fe6.png",
 "logo_src": "https://i.imgur.com/UNZ8bef.png",
-"url": "https://nhl-firetv.amagi.tv/playlist.m3u8",
+"url": "http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -2798,12 +2870,24 @@
 {
 "key": "USANetwork.us@East",
 "id": "USANetwork.us",
-"name": "USA Network [720p]",
+"name": "USA Network [1080p]",
 "plain": "USA Network",
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/1949619fa3a22bb4.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png",
-"url": "http://200.32.231.178/USA_NETWORK/index.m3u8",
+"url": "http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "VideolandSports.tw@SD",
+"id": "VideolandSports.tw",
+"name": "Videoland Sports",
+"plain": "Videoland Sports",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e9f4d3f7bfd297aa.png",
+"logo_src": "https://i.imgur.com/9FCjq5E.png",
+"url": "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport",
 "referrer": null,
 "user_agent": null
 },
@@ -2876,6 +2960,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ac30057eb9629fd0.png",
 "logo_src": "https://i.imgur.com/98kLMjj.png",
 "url": "https://d2e00kr7m9coe4.cloudfront.net/scheduler/scheduleMaster/406.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "WWENetwork.us@SD",
+"id": "WWENetwork.us",
+"name": "WWE Network [1080p]",
+"plain": "WWE Network",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8ebcc4da7d8096ee.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/WWE_Network_logo.svg/500px-WWE_Network_logo.svg.png",
+"url": "http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -3092,6 +3188,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f35c7f19df6ecec9.png",
 "logo_src": "https://i.imgur.com/30ZoF75.png",
 "url": "https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "WWENetwork.us@SD",
+"id": "WWENetwork.us",
+"name": "WWE Network [1080p]",
+"plain": "WWE Network",
+"group": "5 Sports de combat",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8ebcc4da7d8096ee.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/WWE_Network_logo.svg/500px-WWE_Network_logo.svg.png",
+"url": "http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -7124,6 +7232,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4f2141990f69df99.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
 "url": "http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "DisneyChannel.fr@SD",
+"id": "DisneyChannel.fr",
+"name": "Disney Channel [720p]",
+"plain": "Disney Channel",
+"group": "Jeunesse FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4f2141990f69df99.png",
+"logo_src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/2022_Disney_Channel_logo.svg",
+"url": "http://edge02.cdn.omxx.net/live/no/no/disney/disney_channel_hd/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
