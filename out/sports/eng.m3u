@@ -23,7 +23,7 @@ https://bein-xtra-bein.amagi.tv/playlist.m3u8
 https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BellatorMMA.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/092c1af842da9df5.png" tvg-country="US" group-title="Sports English",Bellator MMA
 https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
-#EXTINF:-1 tvg-id="BigTenNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/88d64e8079eb78b4.png" tvg-country="US" group-title="Sports English",Big Ten Network [1080p]
+#EXTINF:-1 tvg-id="BigTenNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3e9f40143253ab1b.png" tvg-country="US" group-title="Sports English",Big Ten Network [1080p]
 http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8
 #EXTINF:-1 tvg-id="BilliardTV.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/28041a9897fce02d.png" tvg-country="US" group-title="Sports English",Billiard TV [1080p] {Geo-blocked}
 https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
@@ -37,7 +37,7 @@ https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
 http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8
 #EXTINF:-1 tvg-id="CricketGold.au" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ac08683248587d90.png" tvg-country="AU" group-title="Sports English",Cricket Gold [1080p]
 https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8
-#EXTINF:-1 tvg-id="DAZN1.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a76007992295655b.png" tvg-country="UK" group-title="Sports English",DAZN 1 (Spain)
+#EXTINF:-1 tvg-id="DAZN1.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a76007992295655b.png" tvg-country="UK" group-title="Sports English",DAZN 1 (Spain) [1080p]
 http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
 #EXTINF:-1 tvg-id="DAZN3.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/782b800ebf671c93.png" tvg-country="UK" group-title="Sports English",DAZN 3 (Spain) [1080p]
 http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
@@ -156,7 +156,7 @@ https://a-cdn.klowdtv.com/live2/nautical_720p/playlist.m3u8
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id="NBATVCanada.ca" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6b4598968335e618.png" tvg-country="CA" group-title="Sports English",NBA TV Canada [1080p]
 http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
-#EXTINF:-1 tvg-id="NBCSportsBoston.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a5b1cb8e3f0e8936.png" tvg-country="US" group-title="Sports English",NBC Sports Boston [1080p]
+#EXTINF:-1 tvg-id="NBCSportsBoston.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ebfc220c7d8d69aa.png" tvg-country="US" group-title="Sports English",NBC Sports Boston [1080p]
 http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8
 #EXTINF:-1 tvg-id="NBCSportsCaliforniaPlus.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f6a319b483bc3af5.png" tvg-country="US" group-title="Sports English",NBC Sports California Plus [1080p] {Not 24/7}
 http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8
@@ -171,7 +171,7 @@ http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="NFLRedZone.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/842371d6e4f4d90c.png" tvg-country="US" group-title="Sports English",NFL RedZone [1080p] {Not 24/7}
 http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/187f3c546af53303.png" tvg-country="RO" group-title="Sports English",NHL AntenaPlay [576p] {Not 24/7}
-https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
+https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8
 #EXTINF:-1 tvg-id="NHLNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a8f38a8fb4c41fe6.png" tvg-country="US" group-title="Sports English",NHL Network [1080p]
 http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8
 #EXTINF:-1 tvg-id="NHRATV.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/38c32f5e310ee7d7.png" tvg-country="US" group-title="Sports English",NHRA TV [1080p]
@@ -323,7 +323,7 @@ https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
 #EXTINF:-1 tvg-id="USANetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/1949619fa3a22bb4.png" tvg-country="US" group-title="Sports English",USA Network [1080p]
 http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
 #EXTINF:-1 tvg-id="VideolandSports.tw" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e9f4d3f7bfd297aa.png" tvg-country="TW" group-title="Sports English",Videoland Sports
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport
 #EXTINF:-1 tvg-id="WSport.za" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/bc2e4e3718bdb838.png" tvg-country="ZA" group-title="Sports English",W-Sport
 http://88.212.7.14/live/wsport_atk/index.m3u8
 #EXTINF:-1 tvg-id="Willow.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c11979555a24a321.png" tvg-country="US" group-title="Sports English",Willow [720p]

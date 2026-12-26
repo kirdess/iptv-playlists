@@ -63,5 +63,5 @@ https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/
 http://edge02.cdn.omxx.net/live/fr/fr/unit/tcm_cinema/index.m3u8
 #EXTINF:-1 tvg-id="TF1SeriesFilms.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/72340419db5d0b30.png" tvg-country="FR" group-title="Films",TF1 Series Films [1080p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="WarnerTV.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e239fcb35beda5cd.png" tvg-country="FR" group-title="Films",Warner TV
+#EXTINF:-1 tvg-id="WarnerTV.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e239fcb35beda5cd.png" tvg-country="FR" group-title="Films",Warner TV [1080p]
 http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8

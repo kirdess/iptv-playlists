@@ -458,7 +458,7 @@
 {
 "key": "WarnerTV.fr@SD",
 "id": "WarnerTV.fr",
-"name": "Warner TV",
+"name": "Warner TV [1080p]",
 "plain": "Warner TV",
 "group": "1 Films FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e239fcb35beda5cd.png",
@@ -914,7 +914,7 @@
 {
 "key": "MGGTV.fr@SD",
 "id": "MGGTV.fr",
-"name": "MGG TV",
+"name": "MGG TV [720p]",
 "plain": "MGG TV",
 "group": "3 Sports FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ef361b0b88247959.png",
@@ -1109,7 +1109,7 @@
 "name": "Big Ten Network [1080p]",
 "plain": "Big Ten Network",
 "group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/88d64e8079eb78b4.png",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3e9f40143253ab1b.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png",
 "url": "http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8",
 "referrer": null,
@@ -1190,7 +1190,7 @@
 {
 "key": "DAZN1.uk@Spain",
 "id": "DAZN1.uk",
-"name": "DAZN 1 (Spain)",
+"name": "DAZN 1 (Spain) [1080p]",
 "plain": "DAZN 1",
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a76007992295655b.png",
@@ -1901,7 +1901,7 @@
 "name": "NBC Sports Boston [1080p]",
 "plain": "NBC Sports Boston",
 "group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a5b1cb8e3f0e8936.png",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ebfc220c7d8d69aa.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/NBC_Sports_Boston.png/960px-NBC_Sports_Boston.png",
 "url": "http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8",
 "referrer": null,
@@ -1987,7 +1987,7 @@
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/187f3c546af53303.png",
 "logo_src": "https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png",
-"url": "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8",
+"url": "https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -2887,7 +2887,7 @@
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e9f4d3f7bfd297aa.png",
 "logo_src": "https://i.imgur.com/9FCjq5E.png",
-"url": "http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport",
+"url": "http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport",
 "referrer": null,
 "user_agent": null
 },
@@ -4363,7 +4363,7 @@
 "group": "Divertissement FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/16777d7a08577aae.png",
 "logo_src": "https://i.imgur.com/7GVp3fW.png",
-"url": "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8",
+"url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/m6_international/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -4514,7 +4514,7 @@
 {
 "key": "SciFi.fr@HD",
 "id": "SciFi.fr",
-"name": "SciFi",
+"name": "SciFi [720p]",
 "plain": "SciFi",
 "group": "Divertissement FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f5b8c9d510d64217.png",
@@ -4627,7 +4627,7 @@
 "group": "Divertissement FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f748a91f231ff163.png",
 "logo_src": "https://i.imgur.com/reYeMuE.png",
-"url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8",
+"url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/w9/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -4850,7 +4850,7 @@
 {
 "key": "2MMonde.ma@HD",
 "id": "2MMonde.ma",
-"name": "2M Monde (HD)",
+"name": "2M Monde (HD) [540p]",
 "plain": "2M Monde",
 "group": "Généraliste FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/b71060a0c4c520b1.png",
@@ -6127,7 +6127,7 @@
 "group": "Généraliste FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/2f2dcc8892457a1d.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/en/thumb/5/54/TMC_logo.svg/960px-TMC_logo.svg.png",
-"url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8",
+"url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/tmc/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -7159,7 +7159,7 @@
 "group": "Jeunesse FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/864d20201fd29482.png",
 "logo_src": "https://i.imgur.com/bWxjtuJ.png",
-"url": "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8",
+"url": "https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -7735,7 +7735,7 @@
 "group": "Musique FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/de521c8338efc5ec.png",
 "logo_src": "https://static.wikia.nocookie.net/logopedia/images/6/68/M6music-95cde0867d.svg/revision/latest?cb=20200412210630",
-"url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_music_hits/live.livx/playlist.m3u8",
+"url": "http://edge02.cdn.omxx.net/live/fr/fr/unit/m6/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
