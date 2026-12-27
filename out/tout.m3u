@@ -192,7 +192,7 @@ http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8
 https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
 #EXTINF:-1 tvg-id="BrondbyTV.se" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6d89267bfc77ddeb.png" tvg-country="SE" group-title="4 Sports EN",Brondby TV
 https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8
-#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/56a515c43c4d260e.png" tvg-country="US" group-title="4 Sports EN",CBS Sports Golazo Network [720p]
+#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/cc40557494066f10.png" tvg-country="US" group-title="4 Sports EN",CBS Sports Golazo Network [720p]
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
 #EXTINF:-1 tvg-id="CBSSportsHQ.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5e639aea0ba8a993.png" tvg-country="US" group-title="4 Sports EN",CBS Sports HQ [720p]
 https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
@@ -334,7 +334,7 @@ http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="NFLRedZone.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/842371d6e4f4d90c.png" tvg-country="US" group-title="4 Sports EN",NFL RedZone [1080p] {Not 24/7}
 http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/187f3c546af53303.png" tvg-country="RO" group-title="4 Sports EN",NHL AntenaPlay [576p] {Not 24/7}
-https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8
+https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
 #EXTINF:-1 tvg-id="NHLNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a8f38a8fb4c41fe6.png" tvg-country="US" group-title="4 Sports EN",NHL Network [1080p]
 http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8
 #EXTINF:-1 tvg-id="NHRATV.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/38c32f5e310ee7d7.png" tvg-country="US" group-title="4 Sports EN",NHRA TV [1080p]
@@ -951,6 +951,8 @@ https://cdn.katapy.io/cache/stream/katapytv/dieu/playlist.m3u8
 http://51.254.199.122:8080/MIKUBATV/index.m3u8
 #EXTINF:-1 tvg-id="MoselleTV.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9e766239e7d8d91e.png" tvg-country="FR" group-title="Généraliste FR",Moselle TV [720p] {Not 24/7}
 https://live.creacast.com/mirabelletv/smil:mirabelletv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="NessmaElJadida.tn" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6791c58b451eb522.png" tvg-country="TN" group-title="Généraliste FR",Nessma El Jadida [720p]
+http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8
 #EXTINF:-1 tvg-id="NetalkoleTV.ht" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/697570b86a664269.png" tvg-country="HT" group-title="Généraliste FR",Netalkole TV [720p] {Not 24/7}
 https://watch.haitilive.net/naktvhd/index.m3u8
 #EXTINF:-1 tvg-id="NouvelleCaledonie1ere.nc" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c1f898ef414ec972.png" tvg-country="NC" group-title="Généraliste FR",Nouvelle Caledonie 1ere [1080p]

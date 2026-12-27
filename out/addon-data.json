@@ -1145,8 +1145,8 @@
 "name": "CBS Sports Golazo Network [720p]",
 "plain": "CBS Sports Golazo Network",
 "group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/56a515c43c4d260e.png",
-"logo_src": "https://i.imgur.com/eMjutHS.png",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/cc40557494066f10.png",
+"logo_src": "https://images.pluto.tv/channels/63a0e33a45264d000850ed7e/colorLogoPNG_1731835813404.png",
 "url": "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8",
 "referrer": null,
 "user_agent": null
@@ -1987,7 +1987,7 @@
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/187f3c546af53303.png",
 "logo_src": "https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png",
-"url": "https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8",
+"url": "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -5624,6 +5624,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9e766239e7d8d91e.png",
 "logo_src": "https://i.imgur.com/hrm5QnU.png",
 "url": "https://live.creacast.com/mirabelletv/smil:mirabelletv.smil/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "NessmaElJadida.tn@SD",
+"id": "NessmaElJadida.tn",
+"name": "Nessma El Jadida [720p]",
+"plain": "Nessma El Jadida",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6791c58b451eb522.png",
+"logo_src": "https://i.imgur.com/66CJtdz.png",
+"url": "http://edge02.cdn.omxx.net/live/ar/tn/xx/nessma_ejdida/index.m3u8",
 "referrer": null,
 "user_agent": null
 },

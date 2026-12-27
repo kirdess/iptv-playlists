@@ -29,7 +29,7 @@ http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8
 https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
 #EXTINF:-1 tvg-id="BrondbyTV.se" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6d89267bfc77ddeb.png" tvg-country="SE" group-title="Sports English",Brondby TV
 https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8
-#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/56a515c43c4d260e.png" tvg-country="US" group-title="Sports English",CBS Sports Golazo Network [720p]
+#EXTINF:-1 tvg-id="CBSSportsGolazoNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/cc40557494066f10.png" tvg-country="US" group-title="Sports English",CBS Sports Golazo Network [720p]
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
 #EXTINF:-1 tvg-id="CBSSportsHQ.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5e639aea0ba8a993.png" tvg-country="US" group-title="Sports English",CBS Sports HQ [720p]
 https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
@@ -171,7 +171,7 @@ http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="NFLRedZone.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/842371d6e4f4d90c.png" tvg-country="US" group-title="Sports English",NFL RedZone [1080p] {Not 24/7}
 http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8
 #EXTINF:-1 tvg-id="NHLAntenaPlay.ro" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/187f3c546af53303.png" tvg-country="RO" group-title="Sports English",NHL AntenaPlay [576p] {Not 24/7}
-https://stream1.antenaplay.ro/promo/nhl-19-2012/chunklist.m3u8
+https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
 #EXTINF:-1 tvg-id="NHLNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a8f38a8fb4c41fe6.png" tvg-country="US" group-title="Sports English",NHL Network [1080p]
 http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8
 #EXTINF:-1 tvg-id="NHRATV.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/38c32f5e310ee7d7.png" tvg-country="US" group-title="Sports English",NHRA TV [1080p]
