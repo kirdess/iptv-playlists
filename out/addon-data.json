@@ -840,6 +840,18 @@
 "user_agent": null
 },
 {
+"key": "ASports.pk@SD",
+"id": "ASports.pk",
+"name": "A Sports [720p]",
+"plain": "A Sports",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d697ca7c9198fc1d.png",
+"logo_src": "https://i.imgur.com/EVJuFRs.png",
+"url": "https://live.msnetworks.net/a-sports/master.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "ACCDigitalNetwork.us@SD",
 "id": "ACCDigitalNetwork.us",
 "name": "ACC Digital Network [1080p]",
@@ -1284,6 +1296,18 @@
 "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
 },
 {
+"key": "Fite.us@SD",
+"id": "Fite.us",
+"name": "Fite [1080p]",
+"plain": "Fite",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6efeccf99ba2a4b9.png",
+"logo_src": "https://i.imgur.com/4w95NZQ.png",
+"url": "https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "FloHockey.us@HD",
 "id": "FloHockey.us",
 "name": "FloHockey [1080p]",
@@ -1519,7 +1543,7 @@
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d53a3be7d7fac7b1.png",
 "logo_src": "https://i.imgur.com/R1hGX1d.png",
-"url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8",
+"url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -1699,7 +1723,7 @@
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/187f3c546af53303.png",
 "logo_src": "https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png",
-"url": "https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8",
+"url": "https://stream1.antenaplay.ro/promo/nhl-02-0301/chunklist.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -2366,12 +2390,12 @@
 {
 "key": "TenSportsPakistan.pk@SD",
 "id": "TenSportsPakistan.pk",
-"name": "Ten Sports Pakistan",
+"name": "Ten Sports Pakistan [720p]",
 "plain": "Ten Sports Pakistan",
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3a28039f7f2fcc4c.png",
 "logo_src": "https://i.imgur.com/58dIRkS.jpeg",
-"url": "http://121.91.61.106:8000/play/a04h/index.m3u8",
+"url": "https://live.msnetworks.net/ten-sports/master.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -6847,9 +6871,9 @@
 "group": "Lifestyle FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/027ed439ea5c4324.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/960px-Fashion_TV_logo.svg.png",
-"url": "https://fta.ektv.in/live/144/144_0.m3u8",
+"url": "https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8",
 "referrer": null,
-"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+"user_agent": null
 },
 {
 "key": "FashionTVParisLOriginal.fr@SD",
@@ -7826,24 +7850,24 @@
 {
 "key": "MTA1World.uk@SD",
 "id": "MTA1World.uk",
-"name": "MTA1 World [720p]",
+"name": "MTA1 World [1080p]",
 "plain": "MTA1 World",
 "group": "Religion FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/aee45f35b3cee9d4.png",
 "logo_src": "https://i.imgur.com/bYiRfAg.png",
-"url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist.m3u8",
+"url": "https://chlivemta1.akamaized.net/hls/live/2010556/mta3alarabia/playlist.m3u8",
 "referrer": null,
 "user_agent": null
 },
 {
 "key": "MTA2Europe.uk@SD",
 "id": "MTA2Europe.uk",
-"name": "MTA2 Europe [720p]",
+"name": "MTA2 Europe [1080p]",
 "plain": "MTA2 Europe",
 "group": "Religion FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/1d20c68b9008a53a.png",
 "logo_src": "https://i.imgur.com/aVts0sz.png",
-"url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta2/playlist.m3u8",
+"url": "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta2_europe/prod_mta2_europe-origin-v1/index-hls.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -7855,7 +7879,7 @@
 "group": "Religion FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8393d50adb46074d.png",
 "logo_src": "https://i.imgur.com/lmVeQQX.png",
-"url": "https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica1/playlist.m3u8",
+"url": "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta4_africa/prod_mta4_africa-origin-v1/index-hls.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -7867,7 +7891,7 @@
 "group": "Religion FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/516290383be87477.png",
 "logo_src": "https://i.imgur.com/9Cobb2i.png",
-"url": "https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica2/playlist.m3u8",
+"url": "https://dq1c55erlhlb2.cloudfront.net/out/v1/prod-mtai-live-shared/prod_mta5_africa/prod_mta5_africa-origin-v1/index-hls.m3u8",
 "referrer": null,
 "user_agent": null
 },

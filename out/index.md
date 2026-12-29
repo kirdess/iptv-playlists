@@ -2,7 +2,7 @@
 
 | Playlist | Chaînes | Avec programme TV |
 |---|---|---|
-| `fra/all.m3u` | 486 | 239 |
+| `fra/all.m3u` | 486 | 240 |
 | `fra/animation.m3u` | 9 | 7 |
 | `fra/auto.m3u` | 1 | 1 |
 | `fra/business.m3u` | 5 | 2 |
@@ -28,9 +28,9 @@
 | `fra/series.m3u` | 24 | 21 |
 | `fra/sports.m3u` | 12 | 9 |
 | `fra/travel.m3u` | 1 | 1 |
-| `fra/undefined.m3u` | 36 | 28 |
+| `fra/undefined.m3u` | 36 | 29 |
 | `sports/fra.m3u` | 12 | 9 |
-| `sports/eng.m3u` | 154 | 82 |
+| `sports/eng.m3u` | 156 | 84 |
 | `sports/combat.m3u` | 16 | 6 |
 | `custom/ma-selection.m3u` | 6 | 5 |
-| `tout.m3u` | 687 | 346 |
+| `tout.m3u` | 689 | 349 |
