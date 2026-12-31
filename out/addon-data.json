@@ -43,7 +43,7 @@
 "group": "0 ma-selection",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/188446253a70db14.png",
 "logo_src": "https://i.imgur.com/u8N6uoj.png",
-"url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
+"url": "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -2018,7 +2018,7 @@
 {
 "key": "PremierSports2.ph@SD",
 "id": "PremierSports2.ph",
-"name": "Premier Sports 2 [1080p]",
+"name": "Premier Sports 2 [1080p] {Geo-blocked}",
 "plain": "Premier Sports 2",
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/78f6962ad2f1d658.png",
@@ -2030,7 +2030,7 @@
 {
 "key": "PremierSports.ph@SD",
 "id": "PremierSports.ph",
-"name": "Premier Sports [1080p]",
+"name": "Premier Sports [1080p] {Geo-blocked}",
 "plain": "Premier Sports",
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/0fd8426ee10106f4.png",
@@ -2516,6 +2516,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/709e638e310eef5e.png",
 "logo_src": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1400003R3_20240709T002034SQUARE.png",
 "url": "https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "TVMsportPlus.mt@SD",
+"id": "TVMsportPlus.mt",
+"name": "TVMsport+ [720p]",
+"plain": "TVMsport+",
+"group": "4 Sports EN",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d4c53fd7e8102bad.png",
+"logo_src": "https://i.imgur.com/YIreFti.png",
+"url": "https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -3744,18 +3756,6 @@
 "user_agent": null
 },
 {
-"key": "zenith.fr@HD",
-"id": "zenith.fr",
-"name": "zenith [1080p]",
-"plain": "zenith",
-"group": "Culture FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7884de3330b6b98e.png",
-"logo_src": "https://znth.tv/images/logo.png",
-"url": "https://live.azenagroup.com/zenith/index.ll.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "13emeRue.fr@SD",
 "id": "13emeRue.fr",
 "name": "13eme Rue [1080p]",
@@ -3812,6 +3812,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/0303b2f4e533648d.png",
 "logo_src": "https://i.imgur.com/ecXMjNl.png",
 "url": "http://5.180.164.197:8080/ARTEFR/index.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "BSTV.ci@SD",
+"id": "BSTV.ci",
+"name": "BS TV [1080p] {Not 24/7}",
+"plain": "BS TV",
+"group": "Divertissement FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/62ad4436a7a36c0f.png",
+"logo_src": "https://i.imgur.com/lnTvL1Z.png",
+"url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -4256,6 +4268,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9dbc801809d64b64.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png",
 "url": "https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "ZikaTV.fr@HD",
+"id": "ZikaTV.fr",
+"name": "ZikaTV [720p]",
+"plain": "ZikaTV",
+"group": "Divertissement FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/1837eefc18c5a1d0.png",
+"logo_src": "https://tv.zikamansle.fr/antenne/habillage-v2/logo.svg",
+"url": "https://tv.zikamansle.fr/flux-direct/live.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -5232,18 +5256,6 @@
 "user_agent": null
 },
 {
-"key": "NTV.ci@SD",
-"id": "NTV.ci",
-"name": "NTV [1080p] {Not 24/7}",
-"plain": "NTV",
-"group": "Généraliste FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3f2c5984f114e4be.png",
-"logo_src": "https://i.imgur.com/qqLXdHz.png",
-"url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "ORTBTV.bj@SD",
 "id": "ORTBTV.bj",
 "name": "ORTB TV [1080i]",
@@ -5940,14 +5952,14 @@
 "user_agent": null
 },
 {
-"key": "zenith.fr@HD",
-"id": "zenith.fr",
-"name": "zenith [1080p]",
-"plain": "zenith",
+"key": "ZikaTV.fr@HD",
+"id": "ZikaTV.fr",
+"name": "ZikaTV [720p]",
+"plain": "ZikaTV",
 "group": "Généraliste FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7884de3330b6b98e.png",
-"logo_src": "https://znth.tv/images/logo.png",
-"url": "https://live.azenagroup.com/zenith/index.ll.m3u8",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/1837eefc18c5a1d0.png",
+"logo_src": "https://tv.zikamansle.fr/antenne/habillage-v2/logo.svg",
+"url": "https://tv.zikamansle.fr/flux-direct/live.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -6355,7 +6367,7 @@
 "group": "Infos FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/188446253a70db14.png",
 "logo_src": "https://i.imgur.com/u8N6uoj.png",
-"url": "https://freem3u.xyz/api/live/play.m3u8?vid=10007",
+"url": "https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -7582,6 +7594,18 @@
 "url": "https://channels.trace.plus/Traceprod/VANILLA_hd/index.m3u8",
 "referrer": "https://trace.plus",
 "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+},
+{
+"key": "ZikaTV.fr@HD",
+"id": "ZikaTV.fr",
+"name": "ZikaTV [720p]",
+"plain": "ZikaTV",
+"group": "Musique FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/1837eefc18c5a1d0.png",
+"logo_src": "https://tv.zikamansle.fr/antenne/habillage-v2/logo.svg",
+"url": "https://tv.zikamansle.fr/flux-direct/live.m3u8",
+"referrer": null,
+"user_agent": null
 },
 {
 "key": "ChassePeche.fr@SD",

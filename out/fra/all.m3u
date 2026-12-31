@@ -158,6 +158,8 @@ https://video1.getstreamhosting.com:1936/8212/8212/playlist.m3u8
 https://stream2.mandarine.media/brionnaistv/brionnaistv/playlist.m3u8
 #EXTINF:-1 tvg-id="Bruzz.be" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9cb35a84e0b6d6ea.png" tvg-country="BE" group-title="Autres",Bruzz [720p]
 https://hls-origin01-bruzz.cdn02.rambla.be/main/adliveorigin-bruzz/_definst_/V3n5YY.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="BSTV.ci" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/62ad4436a7a36c0f.png" tvg-country="CI" group-title="Divertissement",BS TV [1080p] {Not 24/7}
+https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8
 #EXTINF:-1 tvg-id="BX1.be" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/db5970dd14f49cdb.png" tvg-country="BE" group-title="Autres",BX1 [504p]
 https://dlgt0tdl2hpq3.cloudfront.net/rtbf/clr-rtbf/7ec67c8d/index.m3u8
 #EXTINF:-1 tvg-id="CStar.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/adc61c7985da65e6.png" tvg-country="FR" group-title="Divertissement",C Star [720p]
@@ -336,7 +338,7 @@ https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8
 #EXTINF:-1 tvg-id="France2.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d1a637119105176d.png" tvg-country="FR" group-title="Généraliste",France 2 [1080p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="France24.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/188446253a70db14.png" tvg-country="FR" group-title="Infos",France 24 [1080p]
-https://freem3u.xyz/api/live/play.m3u8?vid=10007
+https://live.france24.com/hls/live/2037179-b/F24_FR_HI_HLS/master_5000.m3u8
 #EXTINF:-1 tvg-id="France3.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/26c0873f1ab714eb.png" tvg-country="FR" group-title="Généraliste",France 3 (Cote d'Azur) [720p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3_nice/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="France3.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/26c0873f1ab714eb.png" tvg-country="FR" group-title="Généraliste",France 3 (Lorraine) [1080p]
@@ -592,8 +594,6 @@ https://video1.getstreamhosting.com:1936/8284/8284/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="NRJHits.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/baba763cded9157f.png" tvg-country="FR" group-title="Musique",NRJ Hits
 https://test.946985.filegear-sg.me/proxy/a23981548880f405
-#EXTINF:-1 tvg-id="NTV.ci" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3f2c5984f114e4be.png" tvg-country="CI" group-title="Généraliste",NTV [1080p] {Not 24/7}
-https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8
 #EXTINF:-1 tvg-id="NWEconomie.tg" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c72382573fe6affb.png" tvg-country="TG" group-title="Économie",NW Economie [576p]
 https://hls.newworldtv.com/nw-economie/video/live.m3u8
 #EXTINF:-1 tvg-id="NWInfo.tg" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4015bbb4ffd35ff7.png" tvg-country="TG" group-title="Infos",NW Info [576p]
@@ -1021,7 +1021,7 @@ https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
 https://jmp2.uk/plu-612e044c970e6f00083bcf3b.m3u8
 #EXTINF:-1 tvg-id="ZeeOne.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9dbc801809d64b64.png" tvg-country="UK" group-title="Divertissement",Zee One (French) [720p]
 https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8
-#EXTINF:-1 tvg-id="zenith.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7884de3330b6b98e.png" tvg-country="FR" group-title="Généraliste",zenith [1080p]
-https://live.azenagroup.com/zenith/index.ll.m3u8
+#EXTINF:-1 tvg-id="ZikaTV.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/1837eefc18c5a1d0.png" tvg-country="FR" group-title="Généraliste",ZikaTV [720p]
+https://tv.zikamansle.fr/flux-direct/live.m3u8
 #EXTINF:-1 tvg-id="ZitataTV.mq" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/efc070f7aabf6b3d.png" tvg-country="MQ" group-title="Généraliste",Zitata TV
 https://live.zitata.tv/direct-hls/playlist.m3u8

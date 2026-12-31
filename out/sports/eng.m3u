@@ -198,9 +198,9 @@ https://jmp2.uk/plu-6357f33cb51d2d00077927c6.m3u8
 https://jmp2.uk/plu-5fc54366b04b2300072e31af.m3u8
 #EXTINF:-1 tvg-id="PremierSports1.ie" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c923078f5670f86e.png" tvg-country="IE" group-title="Sports English",Premier Sports 1 [1080p]
 http://94.130.33.171:8089/160/index.m3u8
-#EXTINF:-1 tvg-id="PremierSports2.ph" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/78f6962ad2f1d658.png" tvg-country="PH" group-title="Sports English",Premier Sports 2 [1080p]
+#EXTINF:-1 tvg-id="PremierSports2.ph" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/78f6962ad2f1d658.png" tvg-country="PH" group-title="Sports English",Premier Sports 2 [1080p] {Geo-blocked}
 https://amg19223-amg19223c4-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c4-amgplt0351/playlist.m3u8
-#EXTINF:-1 tvg-id="PremierSports.ph" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/0fd8426ee10106f4.png" tvg-country="PH" group-title="Sports English",Premier Sports [1080p]
+#EXTINF:-1 tvg-id="PremierSports.ph" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/0fd8426ee10106f4.png" tvg-country="PH" group-title="Sports English",Premier Sports [1080p] {Geo-blocked}
 https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8
 #EXTINF:-1 tvg-id="RACERInternational.pl" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9c8537ab4708300f.png" tvg-country="PL" group-title="Sports English",RACER International [1080p]
 https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8
@@ -284,6 +284,8 @@ https://channels.trace.plus/Traceprod/TRACE_SPORT_STARS_sd/index.m3u8
 https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TSNTheOcho.ca" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/709e638e310eef5e.png" tvg-country="CA" group-title="Sports English",TSN The Ocho [1080p]
 https://d3pnbvng3bx2nj.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rds8g35qfqrnv/TSN_The_Ocho.m3u8
+#EXTINF:-1 tvg-id="TVMsportPlus.mt" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d4c53fd7e8102bad.png" tvg-country="MT" group-title="Sports English",TVMsport+ [720p]
+https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8
 #EXTINF:-1 tvg-id="TVSBowlingNetwork.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ccda5a938b1ffeac.png" tvg-country="US" group-title="Sports English",TVS Bowling Network [720p]
 https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8
 #EXTINF:-1 tvg-id="TVSBoxing.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f35c7f19df6ecec9.png" tvg-country="US" group-title="Sports English",TVS Boxing [360p]
