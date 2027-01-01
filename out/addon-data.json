@@ -254,14 +254,14 @@
 {
 "key": "CinePlusClassic.fr@SD",
 "id": "CinePlusClassic.fr",
-"name": "Cine+ Classic [1080p]",
+"name": "Cine+ Classic",
 "plain": "Cine+ Classic",
 "group": "1 Films FR",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3624e5914a350461.png",
 "logo_src": "https://i.imgur.com/y2zeLS3.jpeg",
-"url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027",
+"url": "http://99.27.51.147/CineClassic/index.m3u8",
 "referrer": null,
-"user_agent": null
+"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
 },
 {
 "key": "EmotionL.fr@SD",
@@ -2030,12 +2030,12 @@
 {
 "key": "PremierSports.ph@SD",
 "id": "PremierSports.ph",
-"name": "Premier Sports [1080p] {Geo-blocked}",
+"name": "Premier Sports [1080p]",
 "plain": "Premier Sports",
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/0fd8426ee10106f4.png",
 "logo_src": "https://i.imgur.com/BURPHzI.png",
-"url": "https://amg19223-amg19223c3-amgplt0351.playout.now3.amagi.tv/playlist/amg19223-amg19223c3-amgplt0351/playlist.m3u8",
+"url": "http://136.239.173.10:6610/001/2/ch00000090990000001135/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoP1uzasPUQtxzHrrWIYilSytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001282&contentid=ch00000000000000001282&videoid=ch00000090990000001135&recommendtype=0&userid=1603895214902&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=ZGWMVRUB2AQXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO",
 "referrer": null,
 "user_agent": null
 },
@@ -2522,12 +2522,12 @@
 {
 "key": "TVMsportPlus.mt@SD",
 "id": "TVMsportPlus.mt",
-"name": "TVMsport+ [720p]",
+"name": "TVMsport+ [720p] {Geo-blocked}",
 "plain": "TVMsport+",
 "group": "4 Sports EN",
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d4c53fd7e8102bad.png",
 "logo_src": "https://i.imgur.com/YIreFti.png",
-"url": "https://dist7.tvmi.mt/eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOjU3MjU4MzY2LCJhdWQiOiI3Ny43MS4xNzYuNzYiLCJleHAiOjE3OTg3MzA5Nzd9.cmO51SOsE-VqVUnNjJ0ZlwkcawzvIwi4GsjCcYJRJHY/live/4/0/index.m3u8",
+"url": "http://stream.smashmalta.com:25461/smash/public/29",
 "referrer": null,
 "user_agent": null
 },
@@ -2660,18 +2660,6 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/bc2e4e3718bdb838.png",
 "logo_src": "https://i.imgur.com/K4GDwMp.png",
 "url": "http://88.212.7.14/live/wsport_atk/index.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "Willow.us@SD",
-"id": "Willow.us",
-"name": "Willow [720p]",
-"plain": "Willow",
-"group": "4 Sports EN",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c11979555a24a321.png",
-"logo_src": "https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png",
-"url": "https://tvsen5.aynaott.com/willowhd/index.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -3816,18 +3804,6 @@
 "user_agent": null
 },
 {
-"key": "BSTV.ci@SD",
-"id": "BSTV.ci",
-"name": "BS TV [1080p] {Not 24/7}",
-"plain": "BS TV",
-"group": "Divertissement FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/62ad4436a7a36c0f.png",
-"logo_src": "https://i.imgur.com/lnTvL1Z.png",
-"url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
 "key": "CStar.fr@SD",
 "id": "CStar.fr",
 "name": "C Star [720p]",
@@ -4268,6 +4244,18 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9dbc801809d64b64.png",
 "logo_src": "https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png",
 "url": "https://7689426c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1mcl9aZWVNYWdpY19ITFM/playlist.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
+"key": "Zenith.fr@HD",
+"id": "Zenith.fr",
+"name": "Zenith [1080p]",
+"plain": "Zenith",
+"group": "Divertissement FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7884de3330b6b98e.png",
+"logo_src": "https://znth.tv/images/logo.png",
+"url": "https://live.azenagroup.com/zenith/index.ll.m3u8",
 "referrer": null,
 "user_agent": null
 },
@@ -5952,6 +5940,18 @@
 "user_agent": null
 },
 {
+"key": "Zenith.fr@HD",
+"id": "Zenith.fr",
+"name": "Zenith [1080p]",
+"plain": "Zenith",
+"group": "Généraliste FR",
+"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/7884de3330b6b98e.png",
+"logo_src": "https://znth.tv/images/logo.png",
+"url": "https://live.azenagroup.com/zenith/index.ll.m3u8",
+"referrer": null,
+"user_agent": null
+},
+{
 "key": "ZikaTV.fr@HD",
 "id": "ZikaTV.fr",
 "name": "ZikaTV [720p]",
@@ -6716,18 +6716,6 @@
 "logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f6b1108480e6c734.png",
 "logo_src": "https://i.imgur.com/RgKaoe4.png",
 "url": "https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8",
-"referrer": null,
-"user_agent": null
-},
-{
-"key": "CanalJ.fr@SD",
-"id": "CanalJ.fr",
-"name": "Canal J [1080p]",
-"plain": "Canal J",
-"group": "Jeunesse FR",
-"logo": "https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/53d3ab9706507361.png",
-"logo_src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Canal_J_2019_Logo.png/960px-Canal_J_2019_Logo.png",
-"url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3860888136d301b247640b",
 "referrer": null,
 "user_agent": null
 },
