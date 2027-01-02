@@ -29,7 +29,5 @@ https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
 https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="TNAWrestlingChannel.pl" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e3e5b0b08f8f28f8.png" tvg-country="PL" group-title="Sports de combat",TNA Wrestling Channel [720p]
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039
-#EXTINF:-1 tvg-id="TVMaticFight.br" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a3fa33ed0a104b49.png" tvg-country="BR" group-title="Sports de combat",TVMatic Fight [720p]
-http://cdn.tvmatic.net/fight.m3u8
 #EXTINF:-1 tvg-id="TVSBoxing.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f35c7f19df6ecec9.png" tvg-country="US" group-title="Sports de combat",TVS Boxing [360p]
 https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8

@@ -117,8 +117,6 @@ https://jmp2.uk/plu-5f914f4b36d67d0007a91a04.m3u8
 https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
 #EXTINF:-1 tvg-id="Africa24Sport.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5456c84c354406bf.png" tvg-country="FR" group-title="3 Sports FR",Africa 24 Sport [1080p]
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
-#EXTINF:-1 tvg-id="beINSports2.qa" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/82c18ae3a8a19cce.png" tvg-country="QA" group-title="3 Sports FR",beIN Sports 2 (France)
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
 #EXTINF:-1 tvg-id="CRTVSportsandEntertainment.cm" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/227c9d6c1b016d8c.png" tvg-country="CM" group-title="3 Sports FR",CRTV Sports and Entertainment (SD) [360p]
 #EXTVLCOPT:http-referrer=https://crtv.cm/live/crtv-sport
 https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8
@@ -155,8 +153,6 @@ https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
 https://d4whmvwm0rdvi.cloudfront.net/10007/99951318/hls/master.m3u8?ads._fw_app_bundle=web.xumo.com&ads._fw_app_store_url=&ads._fw_content_category=&ads._fw_content_genre=&ads._fw_content_language=en&ads._fw_content_rating=&ads._fw_coppa=0&ads._fw_deviceMake=GitHubAction&ads._fw_deviceType=3-Connected_TV&ads._fw_device_model=PythonScript&ads._fw_did=a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads._fw_is_lat=0&ads._fw_us_privacy=&ads._fw_vcid2=512116:a5090924-15b1-4b7f-b6cd-2f06e2ba51e1&ads.afid=405342864&ads.appName=XumoPlay&ads.appVersion=1.0.0&ads.asnw=169843&ads.channelId=99951318&ads.csid=xumo_web_NBCUAmericanNinjaWarrior_ssai_cro&ads.sfid=19647852&ads.xumo_channelId=99951318&ads.xumo_contentId=4063&ads.xumo_contentName=NBCUAmericanNinjaWarrior&ads.xumo_providerId=4063&ads.xumo_providerName=NBCUAmericanNinjaWarrior
 #EXTINF:-1 tvg-id="AntenaPlayEvents.ro" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/828892cb07fb240e.png" tvg-country="RO" group-title="4 Sports EN",AntenaPlay Events [576p] {Not 24/7}
 https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8
-#EXTINF:-1 tvg-id="beINSportsEnglish2.qa" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4cae722adfc6c9ed.png" tvg-country="QA" group-title="4 Sports EN",beIN Sports English 2
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1313540
 #EXTINF:-1 tvg-id="beINSPORTSXTRA.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d27a6b9efad96712.png" tvg-country="US" group-title="4 Sports EN",beIN SPORTS XTRA [1080p]
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="BEKSports.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e2e28a1dd41822ca.png" tvg-country="US" group-title="4 Sports EN",BEK Sports (West) [720p]
@@ -380,8 +376,22 @@ https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/playlist.m3u8
 https://636ffd31f0e12.streamlock.net/RacingStream1/RacingStream1/playlist.m3u8
 #EXTINF:-1 tvg-id="SkyRacing2.au" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d7da2308720d2219.png" tvg-country="AU" group-title="4 Sports EN",Sky Racing 2 [720p] {Geo-blocked}
 https://skylivetab-new.akamaized.net/hls/live/2038781/sky2/index.m3u8
-#EXTINF:-1 tvg-id="SkySportsMainEvent.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d2a2d4eb0399675f.png" tvg-country="UK" group-title="4 Sports EN",Sky Sports Main Event [1080p]
-http://94.130.33.171:8089/115/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsCricket.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/6c046f150fe94730.png" tvg-country="UK" group-title="4 Sports EN",Sky Sports Cricket
+http://15.204.22.117/stream/838/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsF1.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/18385b58466bdf05.png" tvg-country="UK" group-title="4 Sports EN",Sky Sports F1
+http://15.204.22.117/stream/840/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsFootball.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/40c136f89a020dcb.png" tvg-country="UK" group-title="4 Sports EN",Sky Sports Football
+http://15.204.22.117/stream/837/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsGolf.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/69641dd7386ee56f.png" tvg-country="UK" group-title="4 Sports EN",Sky Sports Golf
+http://15.204.22.117:80/stream/839/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsNews.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f5ec7666d08e7b4c.png" tvg-country="UK" group-title="4 Sports EN",Sky Sports News
+http://15.204.22.117/stream/1530/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsNFL.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5db16f47b9e48086.png" tvg-country="UK" group-title="4 Sports EN",Sky Sports NFL
+http://15.204.22.117/stream/843/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsRacing.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5ef540ab151d3a54.png" tvg-country="UK" group-title="4 Sports EN",Sky Sports Racing
+http://15.204.22.117/stream/845/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsPlus.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/166f1eee24c31511.png" tvg-country="UK" group-title="4 Sports EN",Sky Sports+
+http://15.204.22.117/stream/1531/index.m3u8
 #EXTINF:-1 tvg-id="SlopesTV.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/77f79c653326d04f.png" tvg-country="US" group-title="4 Sports EN",Slopes TV [720p]
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2241
 #EXTINF:-1 tvg-id="Sport.kg" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/19f2ade640f86399.png" tvg-country="KG" group-title="4 Sports EN",Sport [480p] {Not 24/7}
@@ -418,6 +428,14 @@ https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannelnl-samsungnl/playlist.m3u8
 #EXTINF:-1 tvg-id="TheCowboyChannelCanada.ca" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/452f0c3a488e189c.png" tvg-country="CA" group-title="4 Sports EN",The Cowboy Channel Canada [1080p]
 https://amg17292-amg17292c1-distrotv-us-4170.playouts.now.amagi.tv/playlist/amg17292-tetonridgellc-tetonridgefast-distrotvus/playlist.m3u8
+#EXTINF:-1 tvg-id="TNTSports1.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ca65ac749b3415f2.png" tvg-country="UK" group-title="4 Sports EN",TNT Sports 1
+http://57.128.184.116:80/stream/729/index.m3u8
+#EXTINF:-1 tvg-id="TNTSports2.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c40b525b7399c7c1.png" tvg-country="UK" group-title="4 Sports EN",TNT Sports 2
+http://57.128.184.116/stream/730/index.m3u8
+#EXTINF:-1 tvg-id="TNTSports3.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c3f66bd5d3e77b4e.png" tvg-country="UK" group-title="4 Sports EN",TNT Sports 3
+http://57.128.184.116/stream/731/index.m3u8
+#EXTINF:-1 tvg-id="TNTSports4.uk" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/8ab1ed7a862184b0.png" tvg-country="UK" group-title="4 Sports EN",TNT Sports 4
+http://57.128.184.116/stream/732/index.m3u8
 #EXTINF:-1 tvg-id="TraceSportStars.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/dcce961ec840aa5c.png" tvg-country="FR" group-title="4 Sports EN",Trace Sport Stars (SD)
 #EXTVLCOPT:http-referrer=https://trace.plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36
@@ -492,8 +510,6 @@ https://jmp2.uk/plu-64f6180130ab3300083d896b.m3u8
 https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="TNAWrestlingChannel.pl" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/e3e5b0b08f8f28f8.png" tvg-country="PL" group-title="5 Sports de combat",TNA Wrestling Channel [720p]
 https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883039
-#EXTINF:-1 tvg-id="TVMaticFight.br" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a3fa33ed0a104b49.png" tvg-country="BR" group-title="5 Sports de combat",TVMatic Fight [720p]
-http://cdn.tvmatic.net/fight.m3u8
 #EXTINF:-1 tvg-id="TVSBoxing.us" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/f35c7f19df6ecec9.png" tvg-country="US" group-title="5 Sports de combat",TVS Boxing [360p]
 https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8
 #EXTINF:-1 tvg-id="ADNTVPlus.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/4bd5f84392d627e3.png" tvg-country="FR" group-title="Animation FR",ADN TV+ [720p]
@@ -671,8 +687,6 @@ http://41.205.93.154/LA-UNE/index.m3u8
 http://99.27.51.147:8080/M6/index.m3u8
 #EXTINF:-1 tvg-id="M6.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/16777d7a08577aae.png" tvg-country="FR" group-title="Divertissement FR",M6 (SD) [1080p]
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="M6International.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/3b9a7e836481422f.png" tvg-country="FR" group-title="Divertissement FR",M6 International
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778
 #EXTINF:-1 tvg-id="MTV.fr" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/72e24bb45a2f9a0c.png" tvg-country="FR" group-title="Divertissement FR",MTV [720p]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mtv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="MTVCLASSICS.de" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/9de879a10924f40a.png" tvg-country="DE" group-title="Divertissement FR",MTV CLASSICS
@@ -733,8 +747,6 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u
 https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/096223da6833dc1a.png" tvg-country="CA" group-title="Documentaires FR",NatureTime (France) [1080p]
 https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="PlanetePlusCanada.ca" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/fd117b4248cec308.png" tvg-country="CA" group-title="Documentaires FR",Planete+ Canada
-https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110
 #EXTINF:-1 tvg-id="PlutoTVAnimaux.de" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/865c9c4bf3f53ed6.png" tvg-country="DE" group-title="Documentaires FR",Pluto TV Animaux
 https://jmp2.uk/plu-60925a44f0350600075a1fdc.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAventure.de" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/5060f99e123f8582.png" tvg-country="DE" group-title="Documentaires FR",Pluto TV Aventure
@@ -1349,7 +1361,7 @@ https://tv.voozmedia.fun/benietv/index.m3u8
 #EXTINF:-1 tvg-id="ChabibaTV.sn" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/d25c1616cb3f5376.png" tvg-country="SN" group-title="Religion FR",Chabiba TV [360p] {Not 24/7}
 https://endour.net/hls/RUgLAPCbPdF5oPSTX2Hvl/index.m3u8
 #EXTINF:-1 tvg-id="CNA.dz" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/a8a0ced728c3242b.png" tvg-country="DZ" group-title="Religion FR",CNA [360p] {Not 24/7}
-https://live.creacast.com/cna/stream/playlist.m3u8
+https://live.creacast.com/cna/smil:cna.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="DynamicGospelTV.tg" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/c4948d281cbda27d.png" tvg-country="TG" group-title="Religion FR",Dynamic Gospel TV [480p] {Not 24/7}
 https://ssh101stream.ssh101.com/akamaissh101/ssh101/tvdynamicstream/playlist.m3u8
 #EXTINF:-1 tvg-id="Esaie45Tele.cg" tvg-logo="https://raw.githubusercontent.com/kirdess/iptv-playlists/main/out/posters/ce7a18be4817d8d1.png" tvg-country="CG" group-title="Religion FR",Esaie 45 Tele
